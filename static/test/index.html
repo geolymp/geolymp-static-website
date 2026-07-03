@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>FightCode - Update your robot</title>
+<link href="files/css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="files/fightcode.min.css" type="text/css">
+<style type="text/css" media="screen">.uv-icon{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;display:inline-block;cursor:pointer;position:relative;-webkit-transition:all 300ms;-moz-transition:all 300ms;-o-transition:all 300ms;transition:all 300ms;width:39px;height:39px;position:fixed;z-index:100002;opacity:0.8;-webkit-transition:opacity 100ms;-moz-transition:opacity 100ms;-o-transition:opacity 100ms;transition:opacity 100ms}.uv-icon.uv-bottom-right{bottom:10px;right:12px}.uv-icon.uv-top-right{top:10px;right:12px}.uv-icon.uv-bottom-left{bottom:10px;left:12px}.uv-icon.uv-top-left{top:10px;left:12px}.uv-icon.uv-is-selected{opacity:1}.uv-icon svg{width:39px;height:39px}.uv-popover{font-family:sans-serif;font-weight:100;font-size:13px;color:black;position:fixed;z-index:100001}.uv-popover-content{-webkit-border-radius:5px;-moz-border-radius:5px;-ms-border-radius:5px;-o-border-radius:5px;border-radius:5px;background:white;position:relative;width:325px;height:325px;-webkit-transition:background 200ms;-moz-transition:background 200ms;-o-transition:background 200ms;transition:background 200ms}.uv-bottom .uv-popover-content{-webkit-box-shadow:rgba(0,0,0,0.3) 0 -10px 60px,rgba(0,0,0,0.1) 0 0 20px;-moz-box-shadow:rgba(0,0,0,0.3) 0 -10px 60px,rgba(0,0,0,0.1) 0 0 20px;box-shadow:rgba(0,0,0,0.3) 0 -10px 60px,rgba(0,0,0,0.1) 0 0 20px}.uv-top .uv-popover-content{-webkit-box-shadow:rgba(0,0,0,0.3) 0 10px 60px,rgba(0,0,0,0.1) 0 0 20px;-moz-box-shadow:rgba(0,0,0,0.3) 0 10px 60px,rgba(0,0,0,0.1) 0 0 20px;box-shadow:rgba(0,0,0,0.3) 0 10px 60px,rgba(0,0,0,0.1) 0 0 20px}.uv-left .uv-popover-content{-webkit-box-shadow:rgba(0,0,0,0.3) 10px 0 60px,rgba(0,0,0,0.1) 0 0 20px;-moz-box-shadow:rgba(0,0,0,0.3) 10px 0 60px,rgba(0,0,0,0.1) 0 0 20px;box-shadow:rgba(0,0,0,0.3) 10px 0 60px,rgba(0,0,0,0.1) 0 0 20px}.uv-right .uv-popover-content{-webkit-box-shadow:rgba(0,0,0,0.3) -10px 0 60px,rgba(0,0,0,0.1) 0 0 20px;-moz-box-shadow:rgba(0,0,0,0.3) -10px 0 60px,rgba(0,0,0,0.1) 0 0 20px;box-shadow:rgba(0,0,0,0.3) -10px 0 60px,rgba(0,0,0,0.1) 0 0 20px}.uv-ie8 .uv-popover-content{position:relative}.uv-ie8 .uv-popover-content .uv-popover-content-shadow{display:block;background:black;content:'';position:absolute;left:-15px;top:-15px;width:100%;height:100%;filter:progid:DXImageTransform.Microsoft.Blur(PixelRadius=15,MakeShadow=true,ShadowOpacity=0.30);z-index:-1}.uv-popover-tail{border:9px solid transparent;width:0;z-index:10;position:absolute;-webkit-transition:border-top-color 200ms;-moz-transition:border-top-color 200ms;-o-transition:border-top-color 200ms;transition:border-top-color 200ms}.uv-top .uv-popover-tail{bottom:-20px;border-top:11px solid white}.uv-bottom .uv-popover-tail{top:-20px;border-bottom:11px solid white}.uv-left .uv-popover-tail{right:-20px;border-left:11px solid white}.uv-right .uv-popover-tail{left:-20px;border-right:11px solid white}.uv-popover-loading{background:white;-webkit-border-radius:5px;-moz-border-radius:5px;-ms-border-radius:5px;-o-border-radius:5px;border-radius:5px;position:absolute;width:100%;height:100%;left:0;top:0}.uv-popover-loading-text{position:absolute;top:50%;margin-top:-0.5em;width:100%;text-align:center}.uv-popover-iframe-container{height:100%}.uv-popover-iframe{-webkit-border-radius:5px;-moz-border-radius:5px;-ms-border-radius:5px;-o-border-radius:5px;border-radius:5px;overflow:hidden}.uv-is-hidden{display:none}.uv-is-invisible{display:block !important;visibility:hidden !important}.uv-is-transitioning{display:block !important}.uv-no-transition{-moz-transition:none !important;-webkit-transition:none !important;-o-transition:color 0 ease-in !important;transition:none !important}.uv-fade{opacity:1;-webkit-transition:opacity 200ms ease-out;-moz-transition:opacity 200ms ease-out;-o-transition:opacity 200ms ease-out;transition:opacity 200ms ease-out}.uv-fade.uv-is-hidden{opacity:0}.uv-scale-top,.uv-scale-top-left,.uv-scale-top-right,.uv-scale-bottom,.uv-scale-bottom-left,.uv-scale-bottom-right,.uv-scale-right,.uv-scale-right-top,.uv-scale-right-bottom,.uv-scale-left,.uv-scale-left-top,.uv-scale-left-bottom,.uv-slide-top,.uv-slide-bottom,.uv-slide-left,.uv-slide-right{opacity:1;-webkit-transition:all 80ms ease-out;-moz-transition:all 80ms ease-out;-o-transition:all 80ms ease-out;transition:all 80ms ease-out}.uv-scale-top.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateY(-15%);-moz-transform:scale(0.8) translateY(-15%);-ms-transform:scale(0.8) translateY(-15%);-o-transform:scale(0.8) translateY(-15%);transform:scale(0.8) translateY(-15%)}.uv-scale-top-left.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateY(-15%) translateX(-10%);-moz-transform:scale(0.8) translateY(-15%) translateX(-10%);-ms-transform:scale(0.8) translateY(-15%) translateX(-10%);-o-transform:scale(0.8) translateY(-15%) translateX(-10%);transform:scale(0.8) translateY(-15%) translateX(-10%)}.uv-scale-top-right.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateY(-15%) translateX(10%);-moz-transform:scale(0.8) translateY(-15%) translateX(10%);-ms-transform:scale(0.8) translateY(-15%) translateX(10%);-o-transform:scale(0.8) translateY(-15%) translateX(10%);transform:scale(0.8) translateY(-15%) translateX(10%)}.uv-scale-bottom.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateY(15%);-moz-transform:scale(0.8) translateY(15%);-ms-transform:scale(0.8) translateY(15%);-o-transform:scale(0.8) translateY(15%);transform:scale(0.8) translateY(15%)}.uv-scale-bottom-left.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateY(15%) translateX(-10%);-moz-transform:scale(0.8) translateY(15%) translateX(-10%);-ms-transform:scale(0.8) translateY(15%) translateX(-10%);-o-transform:scale(0.8) translateY(15%) translateX(-10%);transform:scale(0.8) translateY(15%) translateX(-10%)}.uv-scale-bottom-right.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateY(15%) translateX(10%);-moz-transform:scale(0.8) translateY(15%) translateX(10%);-ms-transform:scale(0.8) translateY(15%) translateX(10%);-o-transform:scale(0.8) translateY(15%) translateX(10%);transform:scale(0.8) translateY(15%) translateX(10%)}.uv-scale-right.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateX(15%);-moz-transform:scale(0.8) translateX(15%);-ms-transform:scale(0.8) translateX(15%);-o-transform:scale(0.8) translateX(15%);transform:scale(0.8) translateX(15%)}.uv-scale-right-top.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateX(15%) translateY(-10%);-moz-transform:scale(0.8) translateX(15%) translateY(-10%);-ms-transform:scale(0.8) translateX(15%) translateY(-10%);-o-transform:scale(0.8) translateX(15%) translateY(-10%);transform:scale(0.8) translateX(15%) translateY(-10%)}.uv-scale-right-bottom.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateX(15%) translateY(10%);-moz-transform:scale(0.8) translateX(15%) translateY(10%);-ms-transform:scale(0.8) translateX(15%) translateY(10%);-o-transform:scale(0.8) translateX(15%) translateY(10%);transform:scale(0.8) translateX(15%) translateY(10%)}.uv-scale-left.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateX(-15%);-moz-transform:scale(0.8) translateX(-15%);-ms-transform:scale(0.8) translateX(-15%);-o-transform:scale(0.8) translateX(-15%);transform:scale(0.8) translateX(-15%)}.uv-scale-left-top.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateX(-15%) translateY(-10%);-moz-transform:scale(0.8) translateX(-15%) translateY(-10%);-ms-transform:scale(0.8) translateX(-15%) translateY(-10%);-o-transform:scale(0.8) translateX(-15%) translateY(-10%);transform:scale(0.8) translateX(-15%) translateY(-10%)}.uv-scale-left-bottom.uv-is-hidden{opacity:0;-webkit-transform:scale(0.8) translateX(-15%) translateY(10%);-moz-transform:scale(0.8) translateX(-15%) translateY(10%);-ms-transform:scale(0.8) translateX(-15%) translateY(10%);-o-transform:scale(0.8) translateX(-15%) translateY(10%);transform:scale(0.8) translateX(-15%) translateY(10%)}.uv-slide-top.uv-is-hidden{-webkit-transform:translateY(-100%);-moz-transform:translateY(-100%);-ms-transform:translateY(-100%);-o-transform:translateY(-100%);transform:translateY(-100%)}.uv-slide-bottom.uv-is-hidden{-webkit-transform:translateY(100%);-moz-transform:translateY(100%);-ms-transform:translateY(100%);-o-transform:translateY(100%);transform:translateY(100%)}.uv-slide-left.uv-is-hidden{-webkit-transform:translateX(-100%);-moz-transform:translateX(-100%);-ms-transform:translateX(-100%);-o-transform:translateX(-100%);transform:translateX(-100%)}.uv-slide-right.uv-is-hidden{-webkit-transform:translateX(100%);-moz-transform:translateX(100%);-ms-transform:translateX(100%);-o-transform:translateX(100%);transform:translateX(100%)}
+</style><style type="text/css" media="print">#uvTab,.uv-tray,.uv-icon,.uv-popover,.uv-bubble{display:none!important}</style></head>
+<body data-twttr-rendered="true">
+<header>
+
+
+<div class="context-bar">
+<div class="container">
+
+
+</div>
+</div>
+</header>
+
+<div class="break"></div>
+<div class="create-robot container">
+<div class="header">
+<span class="header-icon"></span>
+<div class="header-title">
+<h1>let’s code a robot?</h1>
+</div>
+<div class="header-subtitle">YOU CAN WATCH THE PREVIEW TO THE RIGHT</div>
+</div>
+<form id="robo-code-form" class="create-robot-form" method="POST">
+<input type="hidden" id="code" name="code" value="
+//FightCode can only understand your robot
+//if its class is called Robot
+var Robot = function(robot) {
+
+};
+
+Robot.prototype.onIdle = function(ev) {
+    var robot = ev.robot;
+    robot.ahead(100);
+    robot.rotateCannon(360);
+    robot.back(100);
+    robot.rotateCannon(360);
+
+};
+
+Robot.prototype.onScannedRobot = function(ev) {
+    var robot = ev.robot;
+    robot.fire();
+
+};
+">
+
+<input type="hidden" name="_method" value="put">
+
+<div class="row">
+<div class="span12">
+<div class="robot-info">
+<div class="robot-color">
+<div class="preview">
+<input type="hidden" id="robot-color" name="robot-color" value="#7a148a">
+<div class="robot-color-preview js-color-picker-preview" style="background-color: rgb(122, 20, 138);">
+</div>
+</div>
+<div class="robot-color-picker-container js-color-picker" style="display: none;">
+</div><div class="sp-container sp-light sp-flat sp-buttons-disabled sp-palette-disabled sp-initial-disabled"><div class="sp-palette-container"><div class="sp-palette sp-thumb sp-cf"></div></div><div class="sp-picker-container"><div class="sp-top sp-cf"><div class="sp-fill"></div><div class="sp-top-inner"><div class="sp-color" style="background-color: rgb(220, 0, 255);"><div class="sp-sat"><div class="sp-val"><div class="sp-dragger" style="top: 28.95294117647059px; left: 58.27536231884058px;"></div></div></div></div><div class="sp-hue"><div class="sp-slider" style="top: 56.994350282485875px;"></div></div></div><div class="sp-alpha"><div class="sp-alpha-inner"><div class="sp-alpha-handle" style="left: 47.5px;"></div></div></div></div><div class="sp-input-container sp-cf"><input class="sp-input" type="text" spellcheck="false"></div><div class="sp-initial sp-thumb sp-cf"></div><div class="sp-button-container sp-cf"><button class="sp-choose">choose</button></div></div></div>
+</div>
+<div class="basic-info">
+<div class="robot-name">
+<textarea name="title" class="input-subtle" require="required" placeholder="ENTER YOUR ROBOT&#39;S NAME">Bo</textarea>
+</div>
+<div class="robot-public">
+<input name="public" id="public" type="checkbox" disabled="disabled">
+<label for="public">public (this means that your robot can be forked by other users)</label>
+<div class="learn-more">
+
+</div>
+</div>
+</div>
+</div>
+<div class="robot-code-container">
+<div class="selector"><select id="enemy"><option value="duck">Duck</option><option value="wall">Wall</option><option value="seeker">Seeker</option></select></div>
+<div class="editor form-col"><div class="CodeMirror"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 186.390625px; left: 217.390625px;"><textarea wrap="off" autocorrect="off" autocapitalize="off" style="position: absolute; padding: 0px; width: 1px; height: 1em;"></textarea></div><div class="CodeMirror-scrollbar" style="display: none;"><div class="CodeMirror-scrollbar-inner"></div></div><div class="CodeMirror-scroll cm-s-ambiance CodeMirror-focused" tabindex="-1"><div style="position: relative;"><div style="position: relative; top: 0px;"><div class="CodeMirror-gutter" style="height: 480px;"><div class="CodeMirror-gutter-text"><pre>1</pre><pre>2</pre><pre>3</pre><pre>4</pre><pre>5</pre><pre>6</pre><pre>7</pre><pre>8</pre><pre>9</pre><pre>10</pre><pre>11</pre><pre>12</pre><pre>13</pre><pre>14</pre><pre>15</pre><pre>16</pre><pre>17</pre><pre>18</pre><pre>19</pre><pre>20</pre><pre>21</pre><pre>22</pre></div></div><div class="CodeMirror-lines"><div style="position: relative; z-index: 0; outline: none; min-width: 377px; margin-left: 43px;"><div style="position: absolute; width: 100%; height: 0px; overflow: hidden; visibility: hidden;"><pre>    <span class="cm-variable-2">robot</span>.<span class="cm-property">ahead</span>(<span class="cm-number">100</span>);<span> </span></pre></div><pre class="CodeMirror-cursor" style="top: 180px; left: 168px; visibility: hidden;">&nbsp;</pre><pre class="CodeMirror-cursor" style="visibility: hidden; left: 376px;">&nbsp;</pre><div style="position: relative; z-index: -1; display: none;"></div><div><pre> </pre><pre><span class="cm-comment">//FightCode can only understand your robot</span></pre><pre><span class="cm-comment">//if its class is called Robot</span></pre><pre><span class="cm-keyword">var</span> <span class="cm-variable">Robot</span> = <span class="cm-keyword">function</span>(<span class="cm-def">robot</span>) {</pre><pre> </pre><pre>};</pre><pre> </pre><pre><span class="cm-variable">Robot</span>.<span class="cm-property">prototype</span>.<span class="cm-property">onIdle</span> = <span class="cm-keyword">function</span>(<span class="cm-def">ev</span>) {</pre><pre>    <span class="cm-keyword">var</span> <span class="cm-def">robot</span> = <span class="cm-variable-2">ev</span>.<span class="cm-property">robot</span>;</pre><pre>    <span class="cm-variable-2">robot</span>.<span class="cm-property">ahead</span>(<span class="cm-number">100</span>);</pre><pre>    <span class="cm-variable-2">robot</span>.<span class="cm-property">rotateCannon</span>(<span class="cm-number">360</span>);</pre><pre>    <span class="cm-variable-2">robot</span>.<span class="cm-property">back</span>(<span class="cm-number">100</span>);</pre><pre>    <span class="cm-variable-2">robot</span>.<span class="cm-property">rotateCannon</span>(<span class="cm-number">360</span>);</pre><pre> </pre><pre>};</pre><pre> </pre><pre><span class="cm-variable">Robot</span>.<span class="cm-property">prototype</span>.<span class="cm-property">onScannedRobot</span> = <span class="cm-keyword">function</span>(<span class="cm-def">ev</span>) {</pre><pre>    <span class="cm-keyword">var</span> <span class="cm-def">robot</span> = <span class="cm-variable-2">ev</span>.<span class="cm-property">robot</span>;</pre><pre>    <span class="cm-variable-2">robot</span>.<span class="cm-property">fire</span>();</pre><pre> </pre><pre>};</pre><pre> </pre></div></div></div></div></div></div></div></div>
+<div class="board-container form-col"><div class="board"><div><div class="tank" style="top: 175px; left: 269.5px;"><div class="body" style="transform: rotate3d(0, 0, 1, 236deg); -webkit-transform: rotate3d(0, 0, 1, 236deg); background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAAgCAYAAAD9qabkAAAERElEQVR4Xu1dTWvUUBS9M6hpp9VNF1VUEFoUxIWL7gQtWJi6ET9wqQsR6cJFceFKXIgbXYiLChUEf4HoSipioUXQhaUiRSzMgIjQL2uL7UwN40xM2mY6TfIm7yU3qdOcdDHM5E3O3PPOPXl5eblNETYwAAYSy0AqsZEjcDAABggGABGAgQQzAANIcOcjdDCwyQBOd2jGj7xOe9uJpmeIDnRo5PXe/txvv/M4Vvu3eV1oOsAH/9BfvPlXTUYr+Qbv6TT0UqPec9G99t32NoEo8W+YcdlbT288+J1dG2eX3Eeq8hpl/LVxDpg8e/UjN74oTpGOOPBl4uTGV42TAz9MnLL4VQM41U7G00cbQo3KCEQCiBJfxgC48VUNgANfRjDc/KsmBge+TJyyCWDbtB//qnFy4IeJUxYfI4B1BXCPQFQNgANfRjAcZ+DakYVqYnDgy8QpmwC2AfjxrxonB36YOGXxqwZwhMhwXtvXXuMv7dBon3kNP2XOEXi95kZ/u+YORMebJPfdBz/82jmJer9Tph3wwb9z+i+p+ts0IWeRQG1Ei90a3Xr3hH6WZ2ihPE/N6Qz9Ks9RT8tZz2nTr/pnajLbNKWaKW3+FY1Ctd33Up5G0w+J5tc+8ko+uzHwwT/0F2/+uWbk27KmCM2tf/zxakJP6GPCxHe6wbdSjg7t7KSSodPhXcdWdw8uPKA3Pc9ocUInfdJ/3QHwwT/0F1/+1TUAqyOshFbZdGOFNNM4rM0yguHCq8AGAHzwD/1Fm39CA7g+dp+OasdVct+z7evlF4EMAPjgH/qLPv9cBtCd6TXeHxyiS9N9lG09H8oAZv9O0fifD0oGAHzwD/3Fl38uAzjTetEY3v+crszepJOZbOwGAHzwD/3Fl39CA9iqEYBtAMDfmhEY+F8z4KToDyMAxxgHIxCMQJI0AhEaQN/cHepqPrFllwDAB//QX/T5h0lAh8VhEhKTkEmahMRtQIcB2AuRcBsStyGTcBuy7kKgYmVZeS1AobJELend1bQKug7AWokIfPCvmoTQn1r+sa4E/KJ/chlGGANQXQkIfPDvNAzor/5CPOHDQFdH7q6exa0HglYqRSqYo4ELey4LJwWt5MukW137gz4MBHzwD/1Fn3+bHgf2KwWmul9UMkz0OK7q8f3aA9+7pBv4934c2k9PqvsbQX/btiAICnJEVxIsTKGKoAVBtmtBDnvIbBck4YpTuSCIX0kkrhJh1/qJRmbcDsyNLyIySnyZxODGVxUMB75MnCK9BMVXjZMDP0ycQfG54pTFxwhg3YL9SkLJGKCMYIKeAUX4qoLhwJeJU/YM5DwDcsXJgR8mzqD4qv0po8vaEm7O/vcsCy4quRX089prJ5my4EFxZEqFAd+/LDv4X5s74eLhf9Y//jFIqMXO+DIYaGwGYACN3X/49WAgFAMwgFD04ctgoLEZgAE0dv/h14OBUAz8AzK5tT46LiR4AAAAAElFTkSuQmCC);"></div><div class="cannon" style="transform: rotate3d(0, 0, 1, 329deg); -webkit-transform: rotate3d(0, 0, 1, 329deg); background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAOCAYAAAA1+Nx+AAACS0lEQVQ4T51UXUhTYRh+zv7O2bepaK4gyUrTzZVTaCySGvQDywsvKiQJItToouii64quul0XdRFZRBFBhXSxm4SUKCiQiKgYaGHDlWSlc7qfjnOezvfCOZ1NkU7f1Tkv7/s+7/M83/sJKDshZ1hhAtOjs8VfkCwMo/kXQnnuv/zrRaIXCi9omwyjzlYPl8UNr9hKPZjgwrNsDPnlLJ7nnpoComTe3JsIotHhg09tutneqAJU6ANutTfR9930dXyS46ZACGCLfZvSIrahXQrBL7avyrygyGgVgzj7vceUXEKzY7siCU7sYmHslDpKJi9H4iCxhUdIqb7klByaHX7cT99YIZkmtzwGQdDkCUhBRNyH1/QtUfiMx+k76K7qxT7Wib6pLmy0bSqpmVpKIuTcS7HxxTh0AM4gzCJ6clx+h2ThC7LLGRypPEFxDhBbeIhzNRfofyjzhIbiHo0vflQZ7aD4AbEBw/IEBuaifwGMDHjh+99vaFLVHzxI38TxqtMEMJyJob/6fAlAOe1T7ghuZYZogFUZ3E5dhdPiQnflSZrq4o8z1FRj0FVxjHryPD6A8RglGs2/hG4yZ7CHHSSTr81ewTqrBx1sPzzWDYjOXMYlT5QA3uZf49vSpLobDE2iHwOp6Nom882dK87QDmjXlOs/OH+PDOSbrMmnSWRm2VYsWr29AS1iAD+L0zpzLgNvPiZ/wNdCwvyidbqPKiN1g9Rwd/IQqq21qLWth88RUO97luKvciP//1QYTdIeOy5NjQrEF4rrbUYWY78/poXyjZO6BuYAAAAASUVORK5CYII=);"></div><div class="life" style="width: 30px;"></div><div class="explosion"></div></div><div class="tank dead" style="top: 18px; left: 249.5px;"><div class="body" style="transform: rotate3d(0, 0, 1, 141deg); -webkit-transform: rotate3d(0, 0, 1, 141deg); background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAAgCAYAAAD9qabkAAAEHElEQVR4Xu1dPWjVUBg9VSFooUuHKrhV6KDgooNTlQotiNRFRaSTog4O7oqT7g4KCu5OgqOLYLsoWJwqtNIKgj/vQQulVTSiPG94L69pktvcL/mS6ssJhEeT+3Led/Kdk5ubm6994EIGyEBtGeirbeQMnAyQAdAAmARkoMYM0ABqfPIZOhnYZABjw17r05KPvUNAownsH/aQ9ne4PWt//DhB+xdLvtV0iE/+mX/V6q8rxkB8D+/4eP7Mw8SZ8j6v3Uo3gTLxr5u4wuXkRDX4B45sXF0WZ9Hltcz4o3HeNzynnUdtfFuctjzSwHeJUxtfGqcGfpE4XfG7BjA6hNbjexuJWpYR2BKgTHwXA9DGlxqABr5LwmjzLxWGBr5LnK4CCG06i39pnBr4ReJ0xWcPoJMB2j0QqQFo4LskjMYVONqzkApDA98lTlcBhAaQxb80Tg38InG64ncNYARoxe/to/f467s87DP38F/NGEHa5+LMWmLswHa8BSSfPmThR8cktvqdLu2IT/7jw391zb9NA3IBCRgEVo97aE79BL78AZY/AP1mY9PI5uyx9GHTt2Zzv1n3mHWHWb9Fmr1/h5EHh4CV9rY08YWtiU/+mX/V6i8xIj84bpLQLCtT5iMQ9OtXduHH7cCoG0bF+GXWw52dt6cx9HEcq3M+/IXseQfEJ//Mv+r0t7UBBGciELRk+WEa7+58ITCCpwUMgPjkn/knUR8g1J/dACZ/A0d3ysDTWj/JaQDEJ//Mv9L1l5yUM3m35c3fhH/qJXBhtNgP+Gy+PiMzABCf/DP/KtNf0gAuPmp5s1fhn58DTh+s3gCIT/6Zf5Xpz24A29UDCA2A+NvTAyP/bQOuSf6xBxDv47AHwh5IjXogdgO41ABOmLeCiix5xgBCARKf/DP/iqgPcNAfBwHjFHMQkoOQNRqE5GPAmAF0JyLxMSQfQ9bgMeTWE4HWzFRgKQlrRlEDEVXlnQcQzEQkPvln/sluA4T6050J+CbFMIoYgHQmIPGThkH+809Fr0H+2V8GGvvedp7GvHm5ZxlYNyWCrpyzu1EgvoGUmYN5XwYiPvln/pWuv02vA2eVApPut5UMs72OKz1+Vnvip5d0I//pr0Nn5ZN0//+Qfz1bEIQFOcorCVakUEXegiC9WpAj7FKHBUm04hQXBMkqiaRVIuzyDWC6mXRgbXwbkWXiuwhDG1+aMBr4LnHa8iUvvjRODfwicebF14rTFZ89gI4FZ5WEcjFAl4TJewW04UsTRgPfJU7XK1D8CqgVpwZ+kTjz4kvPp0teRku4xc9/allwW8mtvNuj904uZcHz4riUCiN+dll28t8eO9Hi4V/Of/5jENlTVrYmAz3FAA2gp04ngyEDMgZoADK+2JoM9BQDNICeOp0MhgzIGPgLeYQlLyGl3KcAAAAASUVORK5CYII=);"></div><div class="cannon" style="transform: rotate3d(0, 0, 1, 141deg); -webkit-transform: rotate3d(0, 0, 1, 141deg); background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAOCAYAAAA1+Nx+AAACCElEQVQ4T6WUT0hUURTGf48WA2lCFkqLwCAZI2nIoTJcGGmERRkEQdhCCQxqY2ObslVZgqC1aWEEzSIIcpNt2tRCKPofGLSQFNtFVqtsMUE8v+N9b+bNjEbPLtzhvTP3nu983znf8yhd7Rmfig2F6PwnqKiGJ6Ne2dl/COQvJZL4dj63OQNb9sC6WmhqdSkqtcdvw8J3mBiIBbR02JLnqruhsQN2HofkGqiKlLcteB7+CFMTsUBcNQ1tPukT0HIadin5cuu3gs3aB/tjyeWR6vRZux4OXIDW7cWVlwIZSPYBzM/Arx+w4yiM7iuTLC/3NJ6Xl2evJDoZaL5S86b1x60eOHcXjum5RT91u4tPf34Nbedd7MMjCgDG4IgYhOvNH5h5Bj+/Qq/ks2UAWUk0NOLe70+6oqxHU9opF06kPXLvNDNXX0YAogzs4ousqzSpGzc1QX29DmD8Oly+VAxQwjhxSgD3BKA8yzMYVJLKjXBWSa2qriBpyKA7YDDYrgL2ryzR0xsUmmwMDouujedFyVCr0jsEsEnvGWl956FjMKkmz72S+WTGVCdcafx7kzHnfpuVBw4VxtT0H5MfrIHm5FC+UKIYZis3Wr1YpOXiLxHm1gdL/l69mX2+CqN1jfmJt2eWMuYarkHNVkmjiWrSXgiAHv/Hp6KoS+HHzqSpqXeGMr1jyBLNtwgz56OvdtxAsgAAAABJRU5ErkJggg==);"></div><div class="life" style="width: 3px;"></div><div class="explosion"></div></div></div></div></div>
+</div>
+<div class="robot-code-error">
+<div class="title">ERROR: </div><div class="error">some very weird error with my robot is going on now</div>
+</div>
+</div>
+</div>
+<div class="buttons-bar">
+<button class="btn" id="submit-btn">SAVE ROBOT</button>
+
+</div>
+</form>
+</div>
+<script>
+document.workerURL = "fightcode.worker.min.js?v=8e184";
+</script>
+
+<script src="fightcode.thirdParty.min.js"></script>
+<script src="fightcode.engine.min.js"></script>
+<script src="fightcode.animation.min.js"></script>
+<script src="fightcode.webApp.min.js"></script>
+
+
+<script type="robot/script" id="robot-code">
+//FightCode can only understand your robot
+//if its class is called Robot
+var Robot = function(robot) {
+
+};
+
+Robot.prototype.onIdle = function(ev) {
+    var robot = ev.robot;
+    robot.ahead(100);
+    robot.rotateCannon(360);
+    robot.back(100);
+    robot.rotateCannon(360);
+
+};
+
+Robot.prototype.onScannedRobot = function(ev) {
+    var robot = ev.robot;
+    robot.fire();
+
+};
+</script>
+
+
+    <div id="default-code">
+        <pre>            <code>//FightCode can only understand your robot
+//if its class is called Robot
+var Robot = function(robot) {
+
+};
+
+Robot.prototype.onIdle = function(ev) {
+    var robot = ev.robot;
+    robot.ahead(100);
+    robot.rotateCannon(360);
+    robot.back(100);
+    robot.rotateCannon(360);
+
+};
+
+Robot.prototype.onScannedRobot = function(ev) {
+    var robot = ev.robot;
+    robot.fire();
+
+};</code>
+        </pre>
+    </div>
+
+    <script type="robot/script" id="duck-code">
+    var Robot = function(robot) {
+    };
+
+    Robot.prototype.onIdle = function(ev) {
+        var robot = ev.robot;
+        robot.ahead(10);
+        robot.back(10);
+        robot.turn(90);
+    };
+    </script>
+
+    <script type="robot/script" id="wall-code">
+    var Robot = function(robot) {
+        robot.turnLeft(robot.angle % 90);
+        robot.turnGunRight(90);
+        robot.clone();
+    };
+
+    Robot.prototype.onIdle = function(ev) {
+        var robot = ev.robot;
+        robot.ahead(1);
+    };
+
+    Robot.prototype.onWallCollision = function(ev) {
+        var robot = ev.robot;
+        robot.turn(ev.bearing + 90);
+    };
+
+    Robot.prototype.onScannedRobot = function(ev) {
+        var rb = ev.robot, scanned = ev.scannedRobot;
+
+        if (scanned.id == rb.parentId ||
+            scanned.parentId == rb.id) {
+            return;
+        }
+
+        rb.fire();
+    };
+
+    Robot.prototype.onRobotCollision = function(ev) {
+        var robot = ev.robot, collidedRobot = ev.collidedRobot;
+        if (!ev.myFault) {
+            return;
+        }
+
+        if (ev.bearing > -90 && ev.bearing < 90) {
+            robot.back(100);
+        } else {
+            robot.ahead(100);
+        }
+    };
+    </script>
+
+    <script type="robot/script" id="seeker-code">
+    var Robot = function(robot) {
+        robot.clone();
+    };
+
+    Robot.prototype.onIdle = function(ev) {
+        var robot = ev.robot;
+        robot.turn(1);
+    };
+
+    Robot.prototype.onWallCollision = function(ev) {
+        var robot = ev.robot;
+        robot.turn(ev.bearing + 90);
+    };
+
+    Robot.prototype.onScannedRobot = function(ev) {
+        var rb = ev.robot, scanned = ev.scannedRobot;
+
+        if (scanned.id == rb.parentId ||
+            scanned.parentId == rb.id) {
+            return;
+        }
+
+        for (var i=0; i<5; i++) {
+            rb.fire();
+            rb.ahead(10);
+        }
+    };
+
+    Robot.prototype.onRobotCollision = function(ev) {
+        var robot = ev.robot, collidedRobot = ev.collidedRobot;
+        if (!ev.myFault) {
+            return;
+        }
+
+        if (ev.bearing > -90 && ev.bearing < 90) {
+            robot.back(100);
+        } else {
+            robot.ahead(100);
+        }
+    };
+    </script>
+
+    <script>
+        var container = $('.board-container');
+        var currentCode = null,
+            currentArena = null,
+            codeMirror = null;
+        var editor = $('.editor')[0];
+        var enemySelector = $('#enemy');
+
+        var errorContainer = $('.robot-code-error');
+        var errorMsg = errorContainer.find('.error');
+
+        var startFight = function(code) {
+            var color = $('.js-color-picker').spectrum('get').toHex();
+
+            if (!code) {
+                code = currentCode;
+            }
+            if (!code) {
+                return;
+            }
+            currentCode = code;
+
+            if (currentArena) {
+                currentArena.stop();
+            }
+
+            var player = {
+                name: "player",
+                code: '"use strict";' + code,
+                color: "#" + color
+            };
+
+            var enemy = enemySelector.val();
+            var enemyCode = $('#' + enemy + '-code').html();
+            var enemy = {
+                name: enemy,
+                code: '"use strict";' + enemyCode,
+                color: "#0098ff"
+            };
+
+            var options = {
+                maxRounds: 10000,
+                boardSize: {
+                    width: container.width(),
+                    height: container.height()
+                },
+                streaming: true
+            };
+
+           currentArena = new FightArena(container, [player, enemy], null, function(error) {
+               errorMsg.html(error + ' <div>Maybe you are using global variables? Your code is run under <a href="https://developer.mozilla.org/en-US/docs/JavaScript/Reference/Functions_and_function_scope/Strict_mode" target="_blank">Strict Mode</a>.</div>');
+                errorContainer.addClass('show');
+                $(editor).addClass('error');
+            }, options);
+        };
+
+        var updatePreview = function() {
+            var code = codeMirror.getValue();
+            $('#code').val(code);
+            var error = null;
+            $(editor).removeClass('error');
+            errorContainer.removeClass('show');
+            try {
+                var func = new Function(code);
+            } catch(exception) {
+                error = exception;
+                console.log(error);
+
+                errorMsg.html(error.toString());
+                errorContainer.addClass('show');
+                $(editor).addClass('error');
+            }
+            if (!error) {
+                startFight(code);
+            }
+        };
+
+        enemySelector.bind('change', function(ev) {
+            updatePreview();
+        });
+
+        (function colorPicker() {
+            var hiddenColor = $('#robot-color');
+
+            var createUpdatePreviewHandler = function(preview) {
+                return function(color) {
+                    hiddenColor.val("#" + color.toHex());
+                    preview.css(preview.data('color-picker-property') || 'background-color', color.toHexString());
+                    updatePreview();
+                }
+            };
+
+            $('.js-color-picker').each(function(i, el) {
+                el = $(el);
+                var preview = $(el.data('color-picker-preview') || '.js-color-picker-preview'),
+                color = '#7a148a';
+if (color === '') {
+color = '#' + Math.floor(Math.random() * Math.pow(2, 24)).toString(16);
+}
+hiddenColor.val(color);
+preview.css(preview.data('color-picker-property') || 'background-color', color);
+el.spectrum({
+color: color,
+flat: true,
+showInput: true,
+showInitial: false,
+showAlpha: false,
+showButtons: false,
+move: createUpdatePreviewHandler(preview),
+change: createUpdatePreviewHandler(preview)
+});
+});
+}());
+(function() {
+var board = $('.board'),
+submitButton = $('#submit-btn');
+
+var robotCodeText = $('#robot-code').html();
+robotCodeText = robotCodeText.replace(/([^< ])([<])([^< ])/gi, "$1 $2 $3").replace(/([^> ])([>])([^> ])/gi, "$1 $2 $3");
+
+var defaultCode = $('#default-code pre code').html();
+var code = null,
+unescapeHtml = function (text) {
+var temp = document.createElement("div");
+temp.innerHTML = text;
+var result = temp.childNodes[0].nodeValue;
+temp.removeChild(temp.firstChild);
+return result;
+};
+if (robotCodeText != "") {
+code = unescapeHtml(robotCodeText);
+} else {
+code = unescapeHtml(defaultCode);
+}
+codeMirror = CodeMirror(editor, {
+value: code,
+mode: "javascript",
+theme: 'ambiance',
+height: 500,
+tabSize: 2,
+lineNumbers: true,
+onChange: updatePreview
+});
+startFight(code);
+var nameEl = $('.robot-name textarea');
+var validate = function() {
+var codeEl = $('#code');
+var editorEl = $('.robot-code-container .editor');
+var isValid = true;
+if (nameEl.val() == '') {
+nameEl.addClass('error');
+isValid = false;
+}
+if (editorEl.is('.error')) {
+isValid = false;
+}
+if (codeEl.val() == '') {
+editorEl.addClass('error');
+isValid = false;
+}
+return isValid;
+};
+submitButton.bind('click', function(ev) {
+$('#code').val(codeMirror.getValue());
+ev.preventDefault();
+ev.stopPropagation();
+if (validate()) {
+var form = $('#robo-code-form');
+form.submit();
+}
+});
+nameEl.bind('change', function(ev) {
+nameEl.removeClass('error');
+if (nameEl.val() == '') {
+nameEl.addClass('error');
+}
+})
+}());
+</script>
+
+
+
+
+</body></html>

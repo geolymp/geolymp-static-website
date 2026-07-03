@@ -1,0 +1,894 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>GeOlymp | Episode II - Analysis</title>
+
+        <meta property="og:type" content="activity"/>
+        <!--meta property="og:url" content="https://geolymp.org/"/-->
+        <!--meta property="og:image" content="https://geolymp.org/static/images/geolymp_meta_image.png"/-->
+		<!--link rel="image_src" href="https://geolymp.org/static/images/geolymp_meta_image.png" /-->
+        <meta property="og:site_name" content="GeOlymp - Progamming Contests"/>
+		<meta property="og:title" content="Episode II - Analysis"/>
+					<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+	<link href="../../css/style.css%3Fv=3.css" rel="stylesheet" type="text/css" />
+
+	
+
+	<link rel="stylesheet" type="text/css" href="../../js/smarkup/skins/style.css"/>
+	<link rel="stylesheet" type="text/css" href="../../js/smarkup/conf/bbcode/style.css"/>
+	<link rel="stylesheet" type="text/css" href="../../js/smarkup/skins/default/style.css"/>
+	<link rel="stylesheet" href="../../js/fancybox/jquery.fancybox-1.3.4.css" type="text/css" media="screen" />
+	<link type="text/css" rel="stylesheet" href="../../js/syntaxhighlighter/styles/shThemeKodoc.css"/>
+
+	<style media="screen" type="text/css">
+		.month, .day, .year {
+		  background-image: url(../../css/images/dates_ka.png);
+		}
+	</style>
+
+
+	<!--script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script-->
+
+	<script type="text/javascript" src="../../js/jquery_1_7_1.min.js"></script>
+
+</head>
+
+<body>
+    <img src="../../static/images/geolymp_meta_image.png" style="display:none"/>
+    
+    <div id="container-wrapper">
+		<div id="header-wrapper">
+        	<div id="header">
+            	<a href="../../index.html"><img id="logo-placeholder" src="../../css/images/logo_placeholder.png"/></a>
+                <div id="site-info">ჯეოლიმპის საიტის წევრები: 60025</div>
+				<!--div id="info-bar-wrapper">
+                	<div id="info-bar-left"></div>
+                    <div id="info-bar">
+						<ul id="info-bar-data">
+							<li>მიმდინარე დრო: 3 ივლისი 2026, 19:56</li>
+							<li>ჯეოლიმპის საიტის წევრები: 60025</li>
+						</ul>
+
+						<ul id="lang-nav">
+							<li><a href="/page/choose_lang/ka">GEO</a></li>
+							<li class="last"><a href="/page/choose_lang/en">ENG</a></li>
+						</ul>
+					</div>
+                    <div id="info-bar-right"></div>
+
+                </div--> <!-- #info-bar-wrapper -->
+                <div id="coming-contest-wrapper">
+												
+															<div id="coming-contest">
+									<div class="caption">კონტესტი დასრულებულია</div>
+										<a href="../../contest/register/1307.html"> GeOlymp Finals Online 2013</a>
+										<div class="clear"></div>
+										<!--a id="contest-register-link" href="https://geolymp.org/page/view/episode-i-2011-results" target="blank">საბოლოო შედეგები</a-->
+								</div>
+							
+							
+
+									</div><!-- #coming-contest-wrapper -->
+				            </div> <!-- #header -->
+        </div>  <!-- #header-wrapper -->
+
+        <div id="container">
+
+        	<div id="left-col">
+        	
+        	
+    <ul id="main-nav" class="red-nav">
+    <li><a href="../../index.html">მთავარი</a></li>
+	<li><a href="../../forum.html">ფორუმი</a></li>
+	<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1" target="blank">სატესტო კონტესტი</a></li>-->
+    <li><a href="../../contest/list/index.html">კონტესტები</a></li>
+	<!--li><a href="/forum">ფორუმი</a></li-->
+    <li><a href="../category/4.html">გარჩევა</a></li>
+	<li><a href="video-analysis.html">ვიდეო გარჩევა</a></li>
+	<!--
+	<li><span class="nav-item">Upsolving</span>
+		<ul class="hidden">
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1300">Series 2013</a></li>
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1200">Series 2012</a></li>
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1100">Series 2011</a></li>
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1000">Series 2010</a></li>
+			<li><span class="nav-item">Bonus Rounds</span>
+				<ul class="hidden">
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Bonus I</a></li>
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1111">Bonus II</a></li>
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Bonus III</a></li>
+				</ul>
+			</li>
+		</ul>
+	</li>
+	-->
+    <!--li><a href="/page/category/2">საგანმანათლებლო</a></li-->
+    <!--li><a href="/page/view/coming_soon">ამოცანების არქივი</a></li>
+    <li><a href="/page/view/coming_soon">ღონისძიებების კალენდარი</a></li-->
+	<li><span class="nav-item">Bonus Episodes</span>
+		<ul class="hidden">
+			<li><span class="nav-item">Bonus I</span>
+				<ul class="hidden">
+					<li><a href="bonus-episode-1-finished.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="bonus-round-1-jury-report.html">ჟიურის დასკვნა</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Upsolving</a></li>-->
+				</ul>
+			</li>
+
+			<li><span class="nav-item">Bonus II</span>
+				<ul class="hidden">
+					<li><a href="geolymp-bonus-II-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1111">Upsolving</a></li>-->
+				</ul>
+			</li>
+
+			<li><span class="nav-item">Bonus III</span>
+				<ul class="hidden">
+					<li><a href="geolymp-bonus-III-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Upsolving</a></li>-->
+				</ul>
+			</li>
+
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2013</span>
+		<ul class="hidden">
+			<li><a href="geolymp-series-2013.html">სერიის წესები</a></li>
+			<li><a href="authors-and-testers-for-geolymp-2013.html">ავტორები და ტესტერები</a></li>
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode1-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode2-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="episode2-2013-freeuni.html">დასწრებული FreeUni-ში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="episode3-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="episode4-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="episode4-2013-kutaisi-atsu.html">დასწრებული ქუთაისში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="episode5-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--li><a href="/page/view/episode5-2013-tsu">დასწრებული თსუ-ში</a></li-->
+				</ul>
+			</li>
+			<li><span class="nav-item">Finals</span>
+				<ul class="hidden">
+					<li><a href="finals-2013-series.html">Final რაუნდი</a></li>
+					<li><a href="../../contest/standings/1306.html">Onsite შედეგები</a></li>
+					<li><a href="../../contest/standings/1307.html">Online შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><a href="../../series/standings/9.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2012</span>
+		<ul class="hidden">
+			<li><a href="geolymp-series-2012.html">სერიის წესები</a></li>
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode1-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode2-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="episode3-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="episode4-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="episode5-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Finals</span>
+				<ul class="hidden">
+					<li><a href="finals-2012-series.html">Final რაუნდი</a></li>
+					<li><a href="../../contest/standings/1206.html">Onsite შედეგები</a></li>
+					<li><a href="../../contest/standings/1207.html">Online შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><a href="../../series/standings/8.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2011</span>
+		<ul class="hidden">
+			<li><a href="geolymp-series-2011.html">სერიის წესები</a></li>
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode-i-2011-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="episode-1-analysis-2011.html">გარჩევა</a></li>
+					<li><a href="episode-1-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode-2-2011-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-2-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+					<li><a href="episode-4-2011-tsu.html">ჯეოლიმპი თსუ-ში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="episode-3-2011-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-3-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+					<li><a href="episode-3-2011-mziuri.html">ჯეოლიმპი მზიურში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="../../contest/standings/1104.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-4-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+					<li><a href="episode-4-2011-freeuni.html">ჯეოლიმპი თავისუფალ უნივერსიტეტში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="../../contest/standings/1105.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<!--li><a href="/page/view/episode-4-jury-report-2011">ჟიურის დასკვნა</a></li>
+					<li><a href="/page/view/episode-4-2011-freeuni">ჯეოლიმპი თავისუფალ უნივერსიტეტში</a></li-->
+				</ul>
+			</li>
+			<li><span class="nav-item">Finals</span>
+				<ul class="hidden">
+					<li><a href="finals-2011-series.html">Final რაუნდი</a></li>
+					<li><a href="../../contest/standings/1106.html">Onsite შედეგები</a></li>
+					<li><a href="../../contest/standings/1107.html">Online შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--li><a href="/page/view/episode-3-analysis-2011">გარჩევა</a></li-->
+					<!--li><a href="/page/view/episode-4-jury-report-2011">ჟიურის დასკვნა</a></li>
+					<li><a href="/page/view/episode-4-2011-freeuni">ჯეოლიმპი თავისუფალ უნივერსიტეტში</a></li-->
+				</ul>
+			</li>
+
+			<li><a href="../../series/standings/7.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2010</span>
+		<ul class="hidden">
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode-i-standings.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-1-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode-ii-finished.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-2-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="about-episode-iii.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-3-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="about-episode-4.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-4-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="geolymp-series-2010-episode-5-finished.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Final</span>
+				<ul class="hidden">
+					<li><a href="completing-geolymp-series-2010.html">Final რაუნდი</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/contest/gsfinal/standings.html">შედეგები</a></li>-->
+				</ul>
+			</li>
+			<li><a href="../standings2010.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<!--li><span class="nav-item">სხვა ოლიმპიადები</span>
+		<ul class="hidden">
+			<li><span class="nav-item">ვეკუას თასი 2011</span>
+				<ul class="hidden">
+					<li><a href="/page/view/vekua-cup-2011">ოლიმპიადის შესახებ</a></li>
+					<li><a href="/page/view/vekua-cup-2011-results">შედეგები</a></li>
+					<li><a href="/page/view/vekua-cup-2011-team-results">გუნდური შედეგები</a></li>
+					<li><a href="/page/view/vekua-cup-2011-ind-results">ინდივიდუალური (დასწრებული) შედეგები</a></li>
+					<li><a href="/page/view/vekua-cup-2011-ind-online-results">ინდივიდუალური (ონლაინ) შედეგები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">ეროვნული ნაკრების შესარჩევი 2011</span>
+				<ul class="hidden">
+					<li><a href="/page/view/national-team-results-2011-day-1">პირველი ტური</a></li>
+					<li><a href="/page/view/national-team-results-2011-day-2">მეორე ტური</a></li>
+					<li><a href="/page/view/national-team-results-2011-final">საბოლოო შედეგები</a></li>
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=26">Upsolving</a></li>
+				</ul>
+			</li>
+			<li><a href="/page/view/baku-international-olympiad-2011">Baku, International Olympiad 2011</a></li>
+			<li><span class="nav-item">ციმბირის XII ღია ოლიმპიადა 2011</span>
+				<ul class="hidden">
+					<li><a href="/page/view/siberian-xii-open-2011">ოლიმპიადის შესახებ</a></li>
+					<li><a href="/static/siberia2011/Results_inet_tour.pdf">საერთო შედეგები</a></li>
+					<li><a href="/static/siberia2011/Invited_teams.pdf">ფინალისტთა სია</a></li>
+				</ul>
+			</li>
+			<li><a href="/page/view/ACM-ICPC-world-championship-quarterfinals">ACM ICPC - სტუდენტური მსოფლიო ჩემპიონატის მეოთხედფინალი</a></li>
+			<li><a href="/page/view/ACM-ICPC-world-championship-semifinals-results">ACM ICPC - სტუდენტური მსოფლიო ჩემპიონატის ნახევარფინალი</a></li>
+		</ul>
+	</li-->
+	<li><a href="http://www.facebook.com/geolymp/photos_albums">ფოტო გალერეა</a></li>
+	<li><a href="faq.html">FAQ</a></li>
+    <li><a href="../team.html">ორგანიზატორები</a></li>
+	<li><a href="sponsors.html">მხარდამჭერები</a><br/><br/><br/></li>
+	<li><span class="nav-item">სხვა ოლიმპიადები</span>
+		<ul class="hidden">
+			<li><a href="../../tag/cloud/2.html">მოსწავლეთა</a></li>
+			<li><a href="../../tag/cloud/1.html">სტუდენტური</a></li>
+			<li><a href="../../tag/cloud/3.html">სხვა შეჯიბრებები და არქივები</a></li>
+		</ul>
+	</li>
+
+</ul>
+            	
+            	
+</div> <!-- #left-col -->
+            <div id="middle-col">
+				
+                			<div class="article">
+			<div class="article-date">
+				<div class="day d-30"></div>
+				<div class="month m-4"></div>
+				<div class="year y-10"></div>
+			</div>
+			<div class="article-header">
+				<a href="episode-2-analysis.html" class="article-cat">გარჩევა</a>
+				<a href="episode-2-analysis.html" class="article-title">Episode II - Analysis</a>				
+			</div>
+			<div class="clear"></div>
+			<div class="article-body">
+				<div><p>გარჩევის pdf ვერსიის სანახავად მიჰყევით <a href="https://www.geolymp.org/static/pdf/GeOlymp_Series_2010_Episode_II_Analysis.pdf">ამ ბმულს.</a></p>
+
+<table  class="stat" style="text-align:center; width:400px; margin:auto;" cellpadding="0" cellspacing="0">  
+	<tbody>  <tr>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=10%>      <b>#</b>    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      <b>ამოცანა</b>    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      <b>ავტორი</b>    </td>  </tr>  <tr>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=10%>      A    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      <a href="episode-2-analysis.html#numbers">numbers</a>    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      ელდარ ბოგდანოვი    </td>  </tr>  <tr>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=10%>      B    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      <a href="episode-2-analysis.html#timediff">timediff</a>  </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      ანდრეი ლუცენკო    </td>  </tr>  <tr>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=10%>     C    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      <a href="episode-2-analysis.html#knight">knight</a>    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>     გიორგი საღინაძე    </td>  </tr>  <tr>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=10%>     D    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      <a href="episode-2-analysis.html#suggestions">suggestions</a>    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>      დავით რაჭველიშვილი    </td>  </tr>  <tr>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=10%>    E    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>     <a href="episode-2-analysis.html#mazesol">mazesol</a>    </td>    <td style="FONT-FAMILY:Arial; TEXT-ALIGN:center" width=25%>     ელდარ ბოგდანოვი    </td>  </tr>  </tbody>
+	</table>				<br><div class="hr"></div><div style=TEXT-ALIGN:center>  <h2 style="text-align:center"><a name="numbers">ამოცანა A. "N-ნიშნა რიცხვები"</a></h2></div><div style="FONT-FAMILY:Arial; TEXT-ALIGN:justify">  დავაკვირდეთ ფიქსირებული <b>N</b>-ისთვის <b>N</b>-ნიშნა რიცხვების სახეს. პირველი ციფრი განსხვავებული უნდა იყოს 0-სგან, ვინაიდან წინააღმდეგ შემთხვევაში შეგვიძლია ეს 0 მოვაცილოთ და რიცხვის მნიშვნელობა არ შეიცვალოს, ანუ (<b>N-1</b>) ციფრიც საკმარისი იქნებოდა ამ რიცხვის ჩასაწერად. შესაბამისად, პირველი ციფრის არჩევის ვარიანტთა რაოდენობა <b>9</b>-ის ტოლია. დანარჩენი ციფრების არჩევანი აღარაა შეზღუდული, ამიტომ რიცხვის დარჩენილი ნაწილისთვის <b>10^(N-1)</b> ვარიანტი არსებობს (აქ <b>^</b> სიმბოლო ხარისხში აყვანას ნიშნავს). შედეგად ვიღებთ, რომ <b>N</b>-ნიშნა რიცხვების რაოდენობა <b>9*10^(N-1)</b> -ის ტოლია. ვინაიდან <b>N</b> შეიძლება 100-ის ტოლიც იყოს, ეს რაოდენობა არც ერთ მარტივ მონაცემთა ტიპში არ ჩაეტევა. მაგრამ ჩვენ მხოლოდ მისი დაბეჭდვა გვჭირდება, ამიტომ საკმარისია 9-იანი დავბეჭდოთ და შემდეგ (<b>N-1</b>) ცალი 0-იანი მივაყოლოთ.<br>  <br>  ერთადერთი გამონაკლისი შემთხვევაა <b>N=1</b>. აქ ჩვენ გვიწევს ანგარიში გავუწიოთ რიცხვს 0, ვინაიდან ის ერთციფრიანია და ამ ციფრის მოცილება აღარ შეიძლება. ამიტომ <b>N=1</b>-ისთვის ამოცანის პასუხი, როგორც მაგალითიდანაც ჩანდა, <b>10-</b>ის ტოლია.<br>  <br>  <br>  <b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b><br/> <br/><br/> </div><div class="hr"></div><div style=TEXT-ALIGN:center>  <h2 style="text-align:center"><a name="timediff">ამოცანა B. "დროის სხვაობა"</a></h2></div><div style="FONT-FAMILY:Arial; TEXT-ALIGN:justify">  ამ ამოცანის ამოხსნა შეიძლება დაიყოს 3 ეტაპად: შემომავალი სტრიქონების წაკითხვა და პარსირება, დროის სხვაობის გამოთვლა, პასუხის გამოტანა. განვიხილოთ სამივე ეტაპი.<br>  <br>  იმის გამო რომ დროის ფორმატში გვაქვს ':' სიმბოლო პირდაპირ რიცხვად ვერ წავიკითხავთ მონაცემებს. უნდა წავიკითხოთ სტრიქონი მთლიანად და შემდეგ რამენაირად გამოვყოთ იქიდან რიცხვები. ამის გასაკეთებლად არის უამრავი გზა, მე განვიხილავ ყველაზე მარტივ ვარიანტებს:<br>  1. შევცვალოთ ':' სიმბოლოები ჰარებით და შემდეგ გამოვიყენოთ sscanf, istringstream.<br>  2. დავყოთ სტრიქონი ':' სიმბოლოს მიხედვით (Java-ში split) და მიღებული ნაწილები პირდაპირ გადავაქციოთ მთელ რიცხვებად (C/C++: atoi(); Java: Integer.valueOf() ).<br>  3. ეს ხერხი ყველა ენაში გამოდგება, მაგრამ არაა მაინც და მაინც მარტივი და შეცდომის დაშვების ალბათობა იზრდება. რადგან ციფრების პოზიციები ზუსტადაა ცნობილი პირდაპირ შევადგინოთ რიცხვები:<br>  
+<pre><code class="brush: js;">int H=10*(S[0]-'0')+(S[1]-'0');
+int M=10*(S[3]-'0')+(S[4]-'0');
+int S=10*(S[6]-'0')+(S[7]-'0');</code></pre>
+არ აქვს მნიშვნელობა რომელ ხერხს ამჯობინებთ, მეორე სტრიქონისთვის იგივე გამოიყენეთ.<br>  <br>  სხვაობის გამოთვლა. იმისთვის რომ მარტივად გამოვთვალოთ სხვაობა გადავიყვანოთ დრო წამებში. ფორმულა ტრივიალურია T=H*60*60+M*60+S. დროის T1 და T2 მომენტებს შორის იქნება T2-T1 თუ T2>T1 და T2-T1+24*60*60 წინააღმდეგ შემთხვევაში (ანუ ეს ის შემთხვევაა, როდესაც სხვადასხვა კალენდარულ დღეებშია შეკითხვა დასმული და პასუხი გაცემული, ამიტომ ერთი დღეღამე უნდა დავუმატოთ).<br>  <br>  სხვაობა d დათვლილია, ახლა უნდა გამოვიტანოთ პასუხი. სულ გვაქვს H=d/60/60 საათი, M=(d/60)%60 წუთი და S=d%60 წამი (პასკალის მოყვარულებისთვის განვმარტავ % ნიშანს, ეს არის მოდულის აღების ოპერაცია ანუ mod პასკალში). იმის მერე რაც გამოვთვალეთ კომპონენტები დანარჩენი ტრივიალურია. თუ კომპონენტი 0-ის ტოლი არაა გამოგვაქვს:<br> 
+<pre><code class="brush: js;">if(H)printf(&quot;%d saati &quot;,H);
+if(M)printf(&quot;%d tsuti &quot;,M);
+if(S)printf(&quot;%d tsami\n&quot;,S);</code></pre>
+<br>  <b>გარჩევა მომზადებულია ანდრეი ლუცენკოს მიერ.<br/> <br/><br/> </b><div class="hr"></div></div><div style=TEXT-ALIGN:center>  <h2 style="text-align:center"><a name="knight">ამოცანა C. "მხედარი"</a></h2></div><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  უპირველესყოვლისა, შევნიშნოთ, რომ ერთი ფერის უჯრაზე დასმული მხედარი თავისი ფერის უჯრებს არ ემუქრება.</p><br/><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  მარტივი მისახვედრია, რომ ისეთი დაფებისათვის, რომელთა სვეტების და სტრიქონების რაოდენობა მეტია ორზე, მხედრების ოპტიმალური განლაგება მიიღწევა მათი ერთი ფერის უჯრებზე დასმით.</p><br/><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  <img alt="" height=398 src="http://www.geolymp.org/static/images/episode2_analysis/dcs2kbpv_15fqthn8dk_b.png" style="BORDER:medium none" width=397></p>  <br><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  ანუ <b>N</b> სტრიქონისა და <b>M</b> სვეტისაგან შედგენილ დაფაზე (<b>N,M > 2</b>) დავსვამთ <b> (N*M + 1) / 2 </b>რაოდენობის მხედარს ამოცანის პირობის გათვალისწინებით.</p><br/><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  ვაჩვენოთ რომ ეს პასუხი არის ნამდვილად მაქსიმალური: </p><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  დავაწყვილოთ დაფის უჯრედები ისე, რომ ყოველი წყვილი ერთმანეთს ემუქრებოდეს და თითოეული უჯრა შედიოდეს მხოლოდ ერთ წყვილში. ხოლო იმ შემთხვევაში როცა დაფის უჯრედების რაოდენობა კენტია დავაწყვილოთ ყველა უჯრა 1 ის გარდა. ასეთი დაწყვილების პოვნა ყოველთვის შეიძლება.</p><br/><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  რადგანაც ყოველი წყვილიდან მხოლოდ ერთ უჯრაზე არის შესაძლებელი მხედრის დასმა, ცხადია რომ პასუხი ვერ იქნება <b>N*M  / 2</b> - ზე (წყვილების რაოდენობა)  მეტი როცა უჯრების რაოდენობა ლუწია და <b>N*M  / 2 + 1 - </b>ზე მეტი, როცა უჯრების რაოდენობა კენტია.</p><br/><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  დავუშვათ რომ <b>N</b> არ აღემატება <b>M</b>- ს და განვიხილოთ დარჩენილი კერძო შემთხვევები:</p><p style="FONT-FAMILY:Arial; MARGIN:0pt 0pt 0pt 36pt; TEXT-ALIGN:justify">  1. <b>N = 1</b>, პასუხი არის <b>M</b>, ერთ სტრიქონში დასმული მხედარი იმავე სტრიქონში არ ემუქრება არც ერთ უჯრას.</p><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  2. <b>N = 2</b>. ამ შემთხვევაში გვრჩება დაუწყვილებელი უჯრები როცა <b>M</b> არ იყოფა 4 ზე. ამ დროს მაქსიმალური პასუხი შეიძლება იყოს წყვილების რაოდენობას დამატებული დაუწყვილებელი უჯრედების რაოდენობა. ზუსტად ასეთ პასუხს მივიღებთ, თუ მხედრებს დავალაგებთ <b>2x2</b> ბლოკებად, ისე როგორც სურათზეა ნაჩვენები.</p><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  <img alt="" height=86 src="http://www.geolymp.org/static/images/episode2_analysis/dcs2kbpv_16x2vdnpff_b.png" style="BORDER:medium none" width=484></p><p style="FONT-FAMILY:Arial; MARGIN:0pt; TEXT-ALIGN:justify">  <br/><b>გარჩევა მომზადებულია გიორგი საღინაძის მიერ.</b><br/></p><div style="FONT-FAMILY:Arial; TEXT-ALIGN:justify">  <br/> <br/> <div class="hr"></div>  <div style=TEXT-ALIGN:center>    <h2 style="text-align:center"><a name="suggestions">ამოცანა D. "Suggestions"</a></h2>  </div></div><div style="FONT-FAMILY:Arial; TEXT-ALIGN:justify">  ამ ამოცანის ამოხსნის ორი გზა არსებობს. პირველი იყენებს ორობითი ძებნის მეთოდს და მეორე <a href=http://en.wikipedia.org/wiki/Trie title=Trie>Trie</a> მონაცემთა სტრუქტურას. ჩვენ განვიხილავთ ორივე მეთოდს.<br>  <br>  პირველი მეთოდით ამ ამოცანის ამოხსნისათვის საჭიროა შემოსული სიტყვების სიმრავლე დავასორტიროთ  ლექსიკოგრაფიულად ზრდადობით. შემდეგ უკვე საჭიროა გვქონდეს ორი ინდექსი L და R რომელიც წარმოადგენს მომხმარებლის მიერ აკრეფილი მიმდინარე ტექსტის შესაბამისი სიტყვების მიმდევრობის პირველ და ბოლო ინდექსს დასორტირებულ მასივში.  ყოველი ახალი სიმბოლოს აკრეფის შემდეგ უნდა მოხდეს ინდექსების განახლება და სიმბოლოს წაშლის შემდეგ უნდა დავბრუნდეთ წინა ეტაპზე დაგენერირებულ ინდექსებზე. ვინაიდან ჩვენი მასივი დასორტირებულია, ინდექსების განახლებისთვის შეგვიძლია გამოვიყენოთ ორობითი ძებნა.<br>  ამ ალგორითმის რეალიზებისას კარგად უნდა დაამუშავოთ შემთხვევა, როდესაც აკრეფილ ტექსტს ან სიმბოლოს წაშლისას მიღებულ ტექსტს არცერთი სიტყვა არ შეესაბამება.<br>  <br>  მეორე მეთოდი პირველზე გაცილებით ადვილია დასაწერად და ასევე უფრო ოპტიმალურიც არის. პირველ რიგში განვიხილოთ თუ რა არის მონაცემთა სტრუქტურა Trie  და ამის შემდეგ უკვე ადვილად წარმოვიდგენთ ამოხსნას. Trie არის ხე, რომლის წიბოებზე წერია ასოები, ხოლო წვეროში წერია ის სიტყვა, რომელიც მიიღება ხის სათავიდან ამ წვერომდე სიარულისას შემხვედრ წიბოებზე დაწერილი ასოების კონკატენაციით.<br>  <br>  ადვილად წარმოდგენისათვის იხილეთ Trie  ხის სურათი, რომელიც აგებულია {Java, Rad, Rand, Raum, Rose} სიტყვების სიმრავლით.<br></div><br style=FONT-FAMILY:Arial><div style="FONT-FAMILY:Arial; TEXT-ALIGN:left">  <img height=339 src="http://www.geolymp.org/static/images/episode2_analysis/dddtxnwf_10gk4gq6dj_b.png" width=238></div><div style="FONT-FAMILY:Arial; TEXT-ALIGN:justify">  ჩვენი ამოცანის ამოსახსნელად გვჭირდება, ავაგოთ ხე შემომავალი სიტყვების საფუძველზე და ყოველ წვეროში შევინახოთ მისი შვილების რაოდენობა, მიღებულ ხეში ვიმოძრაოთ შემომავალი სტრიქონის მიხედვით და ყოველ ჯერზე როდესაც 2ზე მეტ სიღრმეში ჩავალთ დავბეჭდოთ მიმდინარე წვეროს შვილების რაოდენობა. ასევე გასათვალისწინებელია, რომ ხეში მოძრაობისას შეიძლება მოგვიწიოს ხის გარეთ გასვლა, ვინაიდან აკრეფილ ტექსტს არ შეესაბამება არცერთი სიტყვა. ესეთი შემთხვევები კარგად უნდა დავამუშაოთ, რომ უკან დაბრუნებისას კორეკტულად დავბრუნდეთ ხეში.<br></div><br><b>გარჩევა მომზადებულია დავით რაჭველიშვილის მიერ.</b><br/><br/><br/><div class="hr"></div><div style=TEXT-ALIGN:center>  <h2 style="text-align:center"><a name="mazesol">ამოცანა E. "პასიანსი ლაბირინთში"</a></h2></div><br><div style="FONT-FAMILY:Arial; TEXT-ALIGN:justify">  პირველ რიგში, შევნიშნოთ, რომ ნებისმიერ ლაბირინთში საწყისი უჯრედიდან გასასვლელამდე მისაღწევად გასავლელი უჯრედების მიმდევრობა ყოველთვის ერთადერთია. ეს გამომდინარეობს ორი პირობიდან: იქიდან, რომ ლაბირინთში ნებისმიერ ორ თავისუფალ უჯრედს შორის ზუსტად ერთი გზაა, და იქიდან, რომ ჩვენ მხოლოდ უმოკლესი მარშრუტი გვაინტერესებს. ამიტომ, როგორც კი დავადგენთ ამ მიმდევრობას, ლაბირინთი შეგვიძლია დავივიწყოთ. ახლა ჩვენ უკვე გვაინტერესებს, რამდენი ისეთი პასიანსი შეიძლება გაიშალოს, რომელიც ზუსტად შეესაბამება ნაპოვნ მიმდევრობას.<br>  <br>  გამოვყოთ გასავლელი უჯრედების მიმდევრობიდან ერთი მიმართულებით სიარულის უწყვეტი შუალედები. მაგალითისთვის გავიხსენოთ პირობაში მოცემული ტესტი:<br>  
+
+<pre><code class="brush: js;">.X.S
+...X
+.X.X
+.X.X
+.X.X
+.X.X
+.X.X
+.X.X
+EX..</code></pre>
+
+ აქ მოთამაშემ უნდა გაიაროს 1 უჯრედი მარცხნივ, შემდეგ 1 უჯრედი ქვევით, შემდეგ 2 უჯრედი მარცხნივ და შემდეგ 7 უჯრედი ქვევით. <br>  <br>  ვინაიდან ყოველი ფერის კარტი ერთ მიმართულებას შეესაბამება და სხვაზე ვერ ახდენს ზეგავლენას,  ჩვენ შეგვიძლია ოთხივე მიმართულება დამოუკიდებლად განვიხილოთ. მოცემულ მაგალითში, საკმარისია გამოვთვალოთ, რამდენნაირად შეიძლება ჯვრებით ისეთი პასიანსის გაშლა, რომელიც {1 მარცხნივ, 2 მარცხნივ} ნაწილს შეესაბამება და რამდენნაირად შეიძლება გულებით {1 ქვევით, 7 ქვევით} მიმდევრობის შესაბამისი პასიანსის გაშლა. საბოლოო პასუხი მათი ნამრავლი იქნება. საზოგადოდ, ამოცანის პასუხი ოთხივე მიმართულებით გასავლელი მიმდევრობების შესაბამისი პასიანსების რაოდენობათა ნამრავლია.<br>  <br>  განვიხილოთ, როგორ შეიძლება პასუხის დათვლა ყოველი ცალკეული მიმართულებისთვის. პირველ რიგში, შევნიშნოთ, რომ თუ კონკრეტული მონაკვეთის გავლა შეიძლება რაღაც {A<sub>1</sub>, A<sub>2</sub>, ..., A<sub>K</sub>} კარტების სიმრავლით, მაშინ ისინი რა მიმდევრობითაც არ უნდა დავდოთ, შედეგად მაინც ამ მონაკვეთის ბოლო წერტილში აღმოვჩნდებით. ანუ ამ მონაკვეთის გავლა კარტების ამ სიმრავლის გამოყენებით K!-ნაირად არის შესაძლებელი. შედეგად ჩვენ უკვე შეგვიძლია ასეთი ალგორითმის შემოთავაზება: გადავარჩიოთ, კარტების რა სიმრავლე გამოვიყენოთ პირველი მონაკვეთის გასავლელად, რა სიმრავლე (დარჩენილი კარტების) გამოვიყენოთ მეორის გასავლელად და ასე შემდეგ ყველა მონაკვეთისთვის. ყოველი ასეთი სიმრავლეთა კრებულისთვის [ {A<sub>1</sub>,A<sub>2</sub>, ...,A<sub>|A|</sub>}, {B<sub>1</sub>,B<sub>2</sub>, ...,B<sub>|B|</sub>}, ..., {X<sub>1</sub>,X<sub>2</sub>,....,X<sub>|X|</sub>} ] კარგი პასიანსების რაოდენობა იქნება ტოლი (|A|! * |B|! * ... * |X|!)-ის, სადაც |S| S სიმრავლის სიმძლავრეს აღნიშნავს. ერთი მიმართულებისთვის პასიანსების რაოდენობა არის მისი მონაკვეთებისთვის ყველა ასეთი სიმრავლეთა კრებულისთვის პასუხების ჯამი.<br>  <br>  მაგრამ ასეთ კრებულთა რაოდენობა შეიძლება საკმაოდ დიდი აღმოჩნდეს. ალგორითმის ოპტიმიზაციისთვის უნდა მივმართოთ ე.წ. დინამიურ პროგრამირებას. დინამიური პროგრამირება არ წარმოადგენს რამე კონკრეტულ ალგორითმს - ესაა ტექნიკა, რომელიც გულისხმობს ამოცანაში ისეთი ქვეამოცანების გამოყოფას, რომლების ანალიზი ბევრჯერ გვიწევს სრული ამოცანის ამოხსნის დროს და მსგავსი ქვეამოცანების ერთხელ ამოხსნის შედეგების დამახსოვრებას შემდგომი გამოყენებისთვის.<br>  <br>  განვიხილოთ ასეთი სიტუაცია: კონკრეტული მიმართულებისთვის გვაქვს 2 მონაკვეთი სიგრძეებით 8 და 13. ზემოთხსენებული სიმრავლეების კრებულებთა შორის გვექნება შემდეგი ორი: [ {1,3,4}, {2,5,6} ] და [ {1,2,5}, {3,4,6} ]. როგორც ხედავთ, ჯამში ამ ორ მონაკვეთზე ასეთ შემთხვევაში ვხარჯავთ სიმრავლეს {1,2,3,4,5,6}. ამ ორის შემდეგ კიდევ რამოდენიმე მონაკვეთი რომ იყოს, ალგორითმის დარჩენილი ნაწილისთვის არანაირი მნიშვნელობა აღარ აქვს, კონკრეტულად რომელ მონაკვეთს რა კარტების სიმრავლე დასჭირდა - არსებითია მხოლოდ ის, თუ რა კარტებია უკვე გამოყენებული. ამიტომაც ამ ორი მონაკვეთის შემდეგ რა მონაკვეთებიც არ უნდა მოდიოდეს, [ {1,3,4}, {2,5,6} ] სიმრავლეებით დაწყებულ კრებულთა რაოდენობა ტოლია [ {1,2,5}, {3,4,6} ]-ით დაწყებულთა რაოდენობის და შესაბამისად მათთვის პასუხებიც ტოლია. მაშინ არაფერი გვიშლის, ამ პასუხის ერთხელ გამოთვლის შემდეგ დავიმახსოვროთ იგი და მეორედ რომ მივადგებით ანალოგიურ სიტუაციას, უბრალოდ გამოვიყენოთ ეს დამახსოვრებული მნიშვნელობა.<br>  <br>  ფორმალურად, ჩვენ შეგვიძლია დავიმახსოვროთ პასუხები ყოველი წყვილისთვის {გავლილი მონაკვეთების რაოდენობა, გამოყენებული კარტების სიმრავლე}. მონაკვეთების რაოდენობა ვერ იქნება 52-ზე დიდი (ვინაიდან ყოველს 1 მაინც კარტი სჭირდება, წინააღმდეგ შემთხვევაში ამოცანის პასუხი 0-ია), ხოლო სიმრავლეების რაოდენობა 2^13-ია. ყოველი ასეთი წყვილისთვის დაგვჭირდება გამოუყენებელი კარტების ყველა სიმრავლის შემოწმება და მათგან ისეთების ამორჩევა, რომლებში შესული კარტების ჯამური ღირებულება შემდეგი მონაკვეთის სიგრძის ტოლია. ყველა შესაძლო სიმრავლისთვის მათი ქვესიმრავლეების რაოდენობების ჯამი 3^13-ის ტოლია, ამიტომ მთლიანობაში ერთი მიმართულებით პასუხის გამოთვლას 52*3^13-ზე ოპერაციაზე მეტი არ დასჭირდება.<br>  <br>  ბოლოს ერთი-ორი სიტყვა ვთქვათ პასუხის შენახვის თაობაზე. ამოცანის პასუხი ნებისმიერ სტანდარტულ საბაზისო მთელ ტიპს აღემატება, ამიტომ მისი გამოთვლა და ბოლოში 1,000,000,009-ზე გაყოფა არაა მიზანშეწონილი. ცხოვრება შეგვიძლია გავიმარტივოთ მოდულარული არითმეტიკის თვისებების გამოყენებით. კერძოდ, ნებისმიერი მთელი A და B რიცხვების ჯამი და ნამრავლი ექვემდებარება შემდეგ ფორმულებს:<br> 
+<pre><code class="brush: js;">(A+B) mod M = ((A mod M) + (B mod M)) mod M
+(A*B) mod M = ((A mod M) * (B mod M)) mod M</code></pre>
+
+სადაც  mod გაყოფისგან ნაშთის აღების ოპერაციას განსაზღვრავს. ამ ფორმულების დახმარებით ადვილია დანახვა, რომ ალგორითმის მსვლელობის პროცესში მხოლოდ პასუხის ნაშთი რომ ვიმახსოვროთ, საკმარისი იქნება.<br>  <br>  <br>  <b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b><br></div></div>
+				<div class="clear"></div>
+			</div>
+			<div class="tag-area">
+									
+					<ul class="article-tags">
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/GeOlymp.html">GeOlymp</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/GeOlymp%20Series%202010.html">GeOlymp Series 2010</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/Trie%20ხე.html">Trie ხე</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/გარჩევა.html">გარჩევა</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/დინამიური%20პროგრამირება.html">დინამიური პროგრამირება</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/ორობითი%20ძებნა.html">ორობითი ძებნა</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/სორტირება.html">სორტირება</a></div><div class="tag-end"></div></li>					
+											</ul>
+								<div class="clear"></div>
+			</div>
+			<div class="article-bottom"></div>
+		</div>
+							<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="54" class="unrated-coder" href="../../user/profile/arboshiki.html">arboshiki</a> says:</div>
+					<div class="comment-date">14 მაისი 2011, 12:14 </div>
+					<div class="clear"></div>
+					<div class="com-content">თუ შეგიძლიათ რომ Timediff ამოცანის გარჩევა პასკალში დაწეროთ, ფაილის წაკითხვისას მექმნება პრობლემა. დიდი მადლობა წინასწარ.</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4e4a380043e5e.JPG"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="55" class="unrated-coder" href="../../user/profile/varlevani.html">varlevani</a> says:</div>
+					<div class="comment-date">14 მაისი 2011, 16:46 </div>
+					<div class="clear"></div>
+					<div class="com-content"><pre><code class="brush: js;">
+var
+   h1,m1,s1,h2,m2,s2,tsuti,tsami,saati,t1,t2,sxvaoba,e:longint;
+   s:string;
+begin
+   assign(input, 'timediff.in'); reset(input);
+   assign(output, 'timediff.out'); rewrite(output);
+   readln(s);
+   val(copy(s,1,2),h1,e); val(copy(s,4,2),m1,e); val(copy(s,7,2),s1,e);
+   readln(s);
+   val(copy(s,1,2),h2,e); val(copy(s,4,2),m2,e); val(copy(s,7,2),s2,e);
+   t1 := h1 * 60 * 60 + m1 * 60 + s1;
+   t2 := h2 * 60 * 60 + m2 * 60 + s2;
+   sxvaoba := t2 - t1;
+   if sxvaoba &lt; 0 then sxvaoba := sxvaoba + 24 * 60 * 60;
+   saati := sxvaoba div 60 div 60;
+   tsuti := (sxvaoba div 60) mod 60;
+   tsami := sxvaoba mod 60;
+   if saati &gt; 0 then write(saati,' saati ');
+   if tsuti &gt; 0 then write(tsuti,' tsuti ');
+   if tsami &gt; 0 then write(tsami,' tsami');
+   writeln;
+   close(output); close(input);
+end.
+</code></pre><br />
+<br />
+ეს პროგრამაა პასკალში.</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="58" class="unrated-coder" href="../../user/profile/arboshiki.html">arboshiki</a> says:</div>
+					<div class="comment-date">14 მაისი 2011, 23:49 </div>
+					<div class="clear"></div>
+					<div class="com-content">დიდი მადლობა, როგორც ჩანს ერთი საკმაოდ საჭირო ბრძანება არ მცოდნია, ხომ ვერ მეტყვით სად შეიძლება ვნახო პასკალის ბრძანებების განმარტებები? და     val(copy(s,1,2),h1,e); ეს ბრძანება რას ნიშნავს ამასაც ვერ ვხვდები, </div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4e4a380043e5e.JPG"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="59" class="unrated-coder" href="../../user/profile/varlevani.html">varlevani</a> says:</div>
+					<div class="comment-date">15 მაისი 2011, 10:10 </div>
+					<div class="clear"></div>
+					<div class="com-content">val(copy(s,1,2),h1,e) ასრულებს იმავე დავალებას, რასაც :<br />
+h1 := 10 * ( ord(s[1])-ord('0') ) + ord(s[2]) - ord('0');<br />
+<br />
+ფუნქცია copy(s,a,n) ნიშნავს -  s სტრიქონიდან ამოჭერი a ინდექსიდან დაწყებული n ცალი სიმბოლო.<br />
+მაგალითად, copy(s,4,2) ამოჭრის მეოთხე და მეხუთე სიმბოლოს და გადააქცევს ახალ სტრიქონად.<br />
+<br />
+val(s,a,e) ნიშნავს - s სტრიქონი გადაიყვანე a რიცხვში. მაგალითად, თუ s='1234', მაშინ a-ში ჩაიწერება მნიშვნელობა 1234. თუ სტრიქონი არ შეიცავს რიცხვს, მაშინ e ცვლადში ბრუნდება შეცდომის კოდი. e აუცილებლად უნდა იყოს integer ტიპის.<br />
+<br />
+ერთად ეგ ორი ბრძანება შემდენი შინაარსისაა:<br />
+val(copy(s,1,2),h1,e) არის - ამოჭერი s-დან ორი სიმბოლო დაწყებული პირველიდან და გადაიყვანე h1 რიცხვში.<br />
+<br />
+პასკალის ბრძანებების განმარტებები აქ შეიძლება ნახო : http://www.freepascal.org/docs-html/rtl/system/index-5.html . წესით, თვითონ Free Pascal-საც უნდა ჰქონდეს დახმარების ფაილი (help).</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4f930cf0aa34d.jpg"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="60" class="unrated-coder" href="../../user/profile/giorgi123.html">giorgi123</a> says:</div>
+					<div class="comment-date">15 მაისი 2011, 10:51 </div>
+					<div class="clear"></div>
+					<div class="com-content">int main(void)<br />
+{<br />
+        freopen("numbers.in","r",stdin);<br />
+        freopen("numbers.out","w",stdout);<br />
+<br />
+<br />
+        char number[110];<br />
+        int n;<br />
+        scanf("%d",&n);<br />
+        if(n==1) {<br />
+                printf("%d",10);<br />
+                return 1;<br />
+        }<br />
+<br />
+        number[0]='9';<br />
+        int i=1;<br />
+        for(;i<n; i++)<br />
+                number[i]='0';<br />
+        number[i]='\0';<br />
+        printf("%s",number);<br />
+<br />
+<br />
+        return 1;<br />
+}<br />
+<br />
+ჩემთან ეშვება და მუშაობს (პირველი ამოცანის ამონახსნი) და ტესტზე რანთაიმ ერორს მიწერს რატო?</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4e4a380043e5e.JPG"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="61" class="unrated-coder" href="../../user/profile/varlevani.html">varlevani</a> says:</div>
+					<div class="comment-date">15 მაისი 2011, 10:52 </div>
+					<div class="clear"></div>
+					<div class="com-content">return 0 სცადე, აბა</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="63" class="unrated-coder" href="../../user/profile/arboshiki.html">arboshiki</a> says:</div>
+					<div class="comment-date">15 მაისი 2011, 14:42 </div>
+					<div class="clear"></div>
+					<div class="com-content">varlevani:<br />
+  დიდი მადლობა მეგობარო, ძაან დამეხმარე დაახლოებით ასეთი ხერხით h1 := 10 * ( ord(s[1])-ord('0') ) + ord(s[2]) - ord('0'); ამოვხსენი ეგ ამოცანა და საკმაოდ კი ვიწვალე რომ მივხვედრილიყავი არადა გაცილებით მარტივად შეიძლებოდა  თურმე. კი ვფიქრობდი რომ იქნებოდა ასეთი ბრძანება რომელიც string ტიპიდან რიცხვს ამოიღებდა მაგრამ არ ვიცოდი რა ბრძანება იყო. მადლობა კიდევ ერთხელ</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="433" class="unrated-coder" href="../../user/profile/qasrava.html">qasrava</a> says:</div>
+					<div class="comment-date">9 მაისი 2012, 22:58 </div>
+					<div class="clear"></div>
+					<div class="com-content">გთხოვთ D ამოცანის 3 ტესტი მითხრათ ან მიმანიშნოთ რაიმეთი ძალიან მაინტერესებს დიდიხანია ვწვალობ და ვერ მივხვდი,წინასწარ მადლობა</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="434" class="unrated-coder" href="../../user/profile/qasrava.html">qasrava</a> says:</div>
+					<div class="comment-date">9 მაისი 2012, 22:58 </div>
+					<div class="clear"></div>
+					<div class="com-content">გთხოვთ D ამოცანის 3 ტესტი მითხრათ ან მიმანიშნოთ რაიმეთი ძალიან მაინტერესებს დიდიხანია ვწვალობ და ვერ მივხვდი,წინასწარ მადლობა</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4d9897eceed12.jpg"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="446" class="unrated-coder" href="../../user/profile/Quick.html">Quick</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 17:51 </div>
+					<div class="clear"></div>
+					<div class="com-content">და რა მომხმარებლით აგზავნი, როგორ გავიგო რა შეცდომა გაქ თუ არ ვიცი რომელია შენი კოდი? ან საერთოდ რატო გაქ ბევრი მომხმარებელი?</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_50b6631e07b58.jpg"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="447" class="unrated-coder" href="../../user/profile/lashabuxo.html">lashabuxo</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 19:37 </div>
+					<div class="clear"></div>
+					<div class="com-content">chemi dzmac atarebs amocanebs da iq maqvs gashvebuli ai mec avtvirte exla igive rasac chem dzmastan vushvebdi da tu shegidzliat naxet</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="448" class="unrated-coder" href="../../user/profile/qasrava.html">qasrava</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 19:41 </div>
+					<div class="clear"></div>
+					<div class="com-content">chem gverdze da wina komentaris avtoris gverdze ertidaigive kodia exla</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4d9897eceed12.jpg"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="449" class="unrated-coder" href="../../user/profile/Quick.html">Quick</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 19:47 </div>
+					<div class="clear"></div>
+					<div class="com-content">პირობა ვერ გაგიგიათ.<br />&quot;თუ იგი აღემატება 2–ს, დათვლილი იქნას, საძებნ სიტყვათა სიმრავლიდან რამდენი <strong>იწყება</strong> ამ ტექსტით&quot;</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="450" class="unrated-coder" href="../../user/profile/qasrava.html">qasrava</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 19:51 </div>
+					<div class="clear"></div>
+					<div class="com-content">ააა გასაგებია მადლობა.მაგრამ დროში ჩამეჭრა ეხლა 12 ტესტზე და ვიფიქრებ გაუმჯობესებაზე ;რაც მთავარია შეცდომას მივხვდი</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="453" class="unrated-coder" href="../../user/profile/anushki.html">anushki</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 23:45 </div>
+					<div class="clear"></div>
+					<div class="com-content">აქ გარჩეულ ამოცანებს არ შეეხება მაგრამ მაინტერესებს: Linux-ზე პროგრამა ერთდროულად გადის ყველა ტესტს და გიწერს რამდენი გაიარა სულ თუ მიყოლებით ამოწმებს და პირველივე არასწორ პასუხზე შეჩერდება?</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="454" class="unrated-coder" href="../../user/profile/anushki.html">anushki</a> says:</div>
+					<div class="comment-date">11 მაისი 2012, 23:48 </div>
+					<div class="clear"></div>
+					<div class="com-content">და კიდევ მაინტერსებს რესპუბლიკურ ოლიმპიადებზე იგივენაირადაა როგორც <span style="font-size:200%">GeoLymp</span>-ზე?</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="455" class="unrated-coder" href="../../user/profile/nika_1.html">nika_1</a> says:</div>
+					<div class="comment-date">12 მაისი 2012, 0:05 </div>
+					<div class="clear"></div>
+					<div class="com-content">@anushki რესპუბლიკურ ოლიმპიადებზე მგონი ყველა ტესტს გადის ერთდროულად და არ ჩერდება პირველ არასწორზე.GeoLymp-ზე კი არ ვიცი</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="456" class="unrated-coder" href="../../user/profile/nika_1.html">nika_1</a> says:</div>
+					<div class="comment-date">12 მაისი 2012, 0:06 </div>
+					<div class="clear"></div>
+					<div class="com-content">GeoLymp-ზე მგონი პირიქითაა ანუ ჩერდება არასწორ პასუხზე.</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../uploads/avatars/92_4da046b0d9a51.JPG"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="460" class="unrated-coder" href="../../user/profile/gojira.html">gojira</a> says:</div>
+					<div class="comment-date">12 მაისი 2012, 13:20 </div>
+					<div class="clear"></div>
+					<div class="com-content">ვინაიდან GeOlymp-ზე ქულა იწერება მხოლოდ სრულად სწორ ამოხსნაში, პირველივე არასწორად შესრულებულ ტესტზე შემოწმება ჩერდება. Linux აქ არაფერ შუაშია. მოსწავლეთა ოლიმპიადაზე ქულა იწერება ყოველ ტესტში ცალ-ცალკე და ამიტომ შემოწმება ყოველთვის ყველა ტესტზე ხდება.</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+					<div class="comment">
+				<img class="user-avatar" src="../../css/images/default_avatar_92.png"/>
+				<div class="comment-body">
+					<div class="comment-author"><a name="461" class="unrated-coder" href="../../user/profile/anushki.html">anushki</a> says:</div>
+					<div class="comment-date">12 მაისი 2012, 13:26 </div>
+					<div class="clear"></div>
+					<div class="com-content">გასაგებია</div>
+				</div>
+				<div class="clear"></div>
+				
+			</div>
+				<div>
+	<ul class="pagination">
+			<li><a>პირველი</a></li>
+	
+			<li><a>წინა</a></li>
+	
+	
+					<li>1</li>
+		
+	
+					<li><a href="episode-2-analysis%3Fpage=2.html">2</a></li>
+		
+	
+			<li><a href="episode-2-analysis%3Fpage=2.html" rel="next">შემდეგი</a></li>
+	
+			<li><a href="episode-2-analysis%3Fpage=2.html" rel="last">ბოლო</a></li>
+	
+</div><!-- .pagination -->		
+						<div class="info">გთხოვთ გაიარეთ ავტორიზაცია კომენტარის გამოსაქვეყნებლად.</div>
+			            </div> <!-- #middle-col -->
+
+            <div id="right-col">
+
+    
+    
+
+	<a id="facebook-btn" href="http://www.facebook.com/geolymp">სიახლეები Facebook-ზე</a>
+	
+	<div id="supporter-block">
+		<div class="block-header">მხარდამჭერები</div>
+		<br/>
+		<a href="http://president.gov.ge/ge/" target="blank"><img src="../../static/images/supporters/president_administration.png" style="margin:0px"/></a>
+		<br/><br/>
+		<a id="gc" href="http://www.georgiancard.ge/" target="blank"></a>
+		<br/><br/>
+		<!--a href="http://lunet.ge/" target="blank"><img src="/static/images/supporters/lunet.png"/></a-->
+		<a href="http://innotec.ge/" target="blank"><img src="../../static/images/supporters/innotec.jpg" style="margin:0px"/></a>
+		<br/>
+
+	</div> <!-- #supporter-block -->
+
+	<div id="rec-comments-block">
+    <div class="block-header">ახალი კომენტარები</div>
+	 		<table>
+			            <tr>
+                <td><a href="../../user/profile/Dixtosa.html" class="unrated-coder">Dixtosa</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="episode-2-analysis.html">Episode II - Analysis...</a>
+					<div class="comment">Eშისაიდან მოვიდა 3**13?ისე 4 * 52 * 3**13 = 331M+ ...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/Quick.html" class="unrated-coder">Quick</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="final-episode-starts-2013.html">GeOlymp 2013 - ფინალური ეპიზოდი იწყება...</a>
+					<div class="comment">Upsolving ჩაირთო...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/saba_tavdgiridze.html" class="unrated-coder">saba_tavdgiridze</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="final-episode-starts-2013.html">GeOlymp 2013 - ფინალური ეპიზოდი იწყება...</a>
+					<div class="comment">აღარ მინდა.:)...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/saba_tavdgiridze.html" class="unrated-coder">saba_tavdgiridze</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="final-episode-starts-2013.html">GeOlymp 2013 - ფინალური ეპიზოდი იწყება...</a>
+					<div class="comment">B ამოცანის 17 ტესტს ვერ მიმანიშნებთ?...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/tornike5.html" class="unrated-coder">tornike5</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="geolymp-2013-about-finals.html">GeOlymp 2013 - ფინალის შესახებ...</a>
+					<div class="comment">ვაპირებდი იგივე მეკითხა მარა მეგონა უეჭველი იქნება...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/giorgi123.html" class="unrated-coder">giorgi123</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="geolymp-2013-about-finals.html">GeOlymp 2013 - ფინალის შესახებ...</a>
+					<div class="comment">მადლობა.შარშან ფინალში ამოცანების ყურებით ვიფარგლე...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/Elle.html" class="unrated-coder">Elle</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="geolymp-2013-about-finals.html">GeOlymp 2013 - ფინალის შესახებ...</a>
+					<div class="comment">შარშან ფინალს codeblocks-ით წერდით?დავაყენეთ codeb...</div>
+				</td>
+            </tr>
+			        </table>
+	 </div> <!-- #rec-comments-block -->
+    
+</div> <!-- #right-col -->
+            <div class="clear"></div>
+        </div> <!-- #container -->
+    </div> <!-- #container-wrapper -->
+
+<script type="text/javascript" src="../../js/jquery.jeditable/jquery.jeditable.mini.js"></script>
+
+<script type="text/javascript" src="../../js/smarkup/jquery.smarkup.min.js"></script>
+<script type="text/javascript" src="../../js/smarkup/addons/commons/addons.js"></script>
+<script type="text/javascript" src="../../js/smarkup/conf/bbcode/conf.js"></script>
+
+<script type="text/javascript" src="../../js/jquery.countdown/jquery.countdown.pack.js"></script>
+<script type="text/javascript" src="../../js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+<script type="text/javascript" src="../../js/syntaxhighlighter/scripts/shCore.js"></script>
+<script type="text/javascript" src="../../js/geolymp.js"></script>
+<script type="text/javascript" src="../../js/geokbd.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		GeoKBD.map({
+			forms :'comment-form'
+		});
+		$('#main-nav').treelist();
+
+					
+			var contestDate = new Date(2013, 5, 23, 16, 00);
+			//var contestDate = new Date(2011,2,24,14,0);
+			$('#countdown').countdown(
+				{
+					until: contestDate,
+					layout: '<li>{dn}</li><li class="text">დღე</li><li>{hn}</li><li class="text">საათი</li><li>{mn}</li><li class="text">წუთი დაწყებამდე</li>',
+					serverSync: serverTime
+			});
+
+			function serverTime() {
+				var time = null;
+				$.ajax({url: '/serverTime.php',
+				//$.ajax({url: 'http://localhost/geolymp/geolymp/serverTime.php',
+					async: false, dataType: 'text',
+					success: function(text) {
+						time = new Date(text);
+					}, error: function(http, message, exc) {
+						time = new Date();
+				}});
+				return time;
+			}
+		
+
+
+		// Smarkup
+		$('.bbcode-textarea').sMarkUp('bbcode', 250);
+
+					$('.adm').hide();
+		
+		// user post edit
+		$('.user-editable-post').editable('/thread/edit_post', {
+			 id 	   : 'post_id',
+			 name 	   : 'post_content',
+			 type      : 'textarea',
+			 cancel    : 'გაუქმება',
+			 submit    : 'შენახვა',
+			 onblur    : 'ignore',
+			 event     : "dblclick",
+			 indicator : '<img src="../../js/jquery.jeditable/indicator.gif">',
+			 tooltip   : 'ჩასწორებისთვის ორჯერ დააჭირეთ...',
+			 loadurl   : '/thread/get_ajax_post'
+		 });
+
+		$('.user-post-edit').click(function(){
+			var post_id = $(this).attr('rel');
+			$('#p' + post_id).dblclick();
+		});
+
+	});
+</script>
+
+
+</body>
+</html>

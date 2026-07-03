@@ -1,0 +1,770 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>GeOlymp | Georgian Subregional Contest 2011 - Analysis</title>
+
+        <meta property="og:type" content="activity"/>
+        <!--meta property="og:url" content="https://geolymp.org/"/-->
+        <!--meta property="og:image" content="https://geolymp.org/static/images/geolymp_meta_image.png"/-->
+		<!--link rel="image_src" href="https://geolymp.org/static/images/geolymp_meta_image.png" /-->
+        <meta property="og:site_name" content="GeOlymp - Progamming Contests"/>
+		<meta property="og:title" content="Georgian Subregional Contest 2011 - Analysis"/>
+					<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+	<link href="../../css/style.css%3Fv=3.css" rel="stylesheet" type="text/css" />
+
+	
+
+	<link rel="stylesheet" type="text/css" href="../../js/smarkup/skins/style.css"/>
+	<link rel="stylesheet" type="text/css" href="../../js/smarkup/conf/bbcode/style.css"/>
+	<link rel="stylesheet" type="text/css" href="../../js/smarkup/skins/default/style.css"/>
+	<link rel="stylesheet" href="../../js/fancybox/jquery.fancybox-1.3.4.css" type="text/css" media="screen" />
+	<link type="text/css" rel="stylesheet" href="../../js/syntaxhighlighter/styles/shThemeKodoc.css"/>
+
+	<style media="screen" type="text/css">
+		.month, .day, .year {
+		  background-image: url(../../css/images/dates_ka.png);
+		}
+	</style>
+
+
+	<!--script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script-->
+
+	<script type="text/javascript" src="../../js/jquery_1_7_1.min.js"></script>
+
+</head>
+
+<body>
+    <img src="../../static/images/geolymp_meta_image.png" style="display:none"/>
+    
+    <div id="container-wrapper">
+		<div id="header-wrapper">
+        	<div id="header">
+            	<a href="../../index.html"><img id="logo-placeholder" src="../../css/images/logo_placeholder.png"/></a>
+                <div id="site-info">ჯეოლიმპის საიტის წევრები: 60025</div>
+				<!--div id="info-bar-wrapper">
+                	<div id="info-bar-left"></div>
+                    <div id="info-bar">
+						<ul id="info-bar-data">
+							<li>მიმდინარე დრო: 3 ივლისი 2026, 19:56</li>
+							<li>ჯეოლიმპის საიტის წევრები: 60025</li>
+						</ul>
+
+						<ul id="lang-nav">
+							<li><a href="/page/choose_lang/ka">GEO</a></li>
+							<li class="last"><a href="/page/choose_lang/en">ENG</a></li>
+						</ul>
+					</div>
+                    <div id="info-bar-right"></div>
+
+                </div--> <!-- #info-bar-wrapper -->
+                <div id="coming-contest-wrapper">
+												
+															<div id="coming-contest">
+									<div class="caption">კონტესტი დასრულებულია</div>
+										<a href="../../contest/register/1307.html"> GeOlymp Finals Online 2013</a>
+										<div class="clear"></div>
+										<!--a id="contest-register-link" href="https://geolymp.org/page/view/episode-i-2011-results" target="blank">საბოლოო შედეგები</a-->
+								</div>
+							
+							
+
+									</div><!-- #coming-contest-wrapper -->
+				            </div> <!-- #header -->
+        </div>  <!-- #header-wrapper -->
+
+        <div id="container">
+
+        	<div id="left-col">
+        	
+        	
+    <ul id="main-nav" class="red-nav">
+    <li><a href="../../index.html">მთავარი</a></li>
+	<li><a href="../../forum.html">ფორუმი</a></li>
+	<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1" target="blank">სატესტო კონტესტი</a></li>-->
+    <li><a href="../../contest/list/index.html">კონტესტები</a></li>
+	<!--li><a href="/forum">ფორუმი</a></li-->
+    <li><a href="../category/4.html">გარჩევა</a></li>
+	<li><a href="video-analysis.html">ვიდეო გარჩევა</a></li>
+	<!--
+	<li><span class="nav-item">Upsolving</span>
+		<ul class="hidden">
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1300">Series 2013</a></li>
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1200">Series 2012</a></li>
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1100">Series 2011</a></li>
+			<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1000">Series 2010</a></li>
+			<li><span class="nav-item">Bonus Rounds</span>
+				<ul class="hidden">
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Bonus I</a></li>
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1111">Bonus II</a></li>
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Bonus III</a></li>
+				</ul>
+			</li>
+		</ul>
+	</li>
+	-->
+    <!--li><a href="/page/category/2">საგანმანათლებლო</a></li-->
+    <!--li><a href="/page/view/coming_soon">ამოცანების არქივი</a></li>
+    <li><a href="/page/view/coming_soon">ღონისძიებების კალენდარი</a></li-->
+	<li><span class="nav-item">Bonus Episodes</span>
+		<ul class="hidden">
+			<li><span class="nav-item">Bonus I</span>
+				<ul class="hidden">
+					<li><a href="bonus-episode-1-finished.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="bonus-round-1-jury-report.html">ჟიურის დასკვნა</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Upsolving</a></li>-->
+				</ul>
+			</li>
+
+			<li><span class="nav-item">Bonus II</span>
+				<ul class="hidden">
+					<li><a href="geolymp-bonus-II-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1111">Upsolving</a></li>-->
+				</ul>
+			</li>
+
+			<li><span class="nav-item">Bonus III</span>
+				<ul class="hidden">
+					<li><a href="geolymp-bonus-III-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=1010">Upsolving</a></li>-->
+				</ul>
+			</li>
+
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2013</span>
+		<ul class="hidden">
+			<li><a href="geolymp-series-2013.html">სერიის წესები</a></li>
+			<li><a href="authors-and-testers-for-geolymp-2013.html">ავტორები და ტესტერები</a></li>
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode1-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode2-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="episode2-2013-freeuni.html">დასწრებული FreeUni-ში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="episode3-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="episode4-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="episode4-2013-kutaisi-atsu.html">დასწრებული ქუთაისში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="episode5-2013-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--li><a href="/page/view/episode5-2013-tsu">დასწრებული თსუ-ში</a></li-->
+				</ul>
+			</li>
+			<li><span class="nav-item">Finals</span>
+				<ul class="hidden">
+					<li><a href="finals-2013-series.html">Final რაუნდი</a></li>
+					<li><a href="../../contest/standings/1306.html">Onsite შედეგები</a></li>
+					<li><a href="../../contest/standings/1307.html">Online შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><a href="../../series/standings/9.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2012</span>
+		<ul class="hidden">
+			<li><a href="geolymp-series-2012.html">სერიის წესები</a></li>
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode1-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode2-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="episode3-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="episode4-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="episode5-2012-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Finals</span>
+				<ul class="hidden">
+					<li><a href="finals-2012-series.html">Final რაუნდი</a></li>
+					<li><a href="../../contest/standings/1206.html">Onsite შედეგები</a></li>
+					<li><a href="../../contest/standings/1207.html">Online შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+				</ul>
+			</li>
+			<li><a href="../../series/standings/8.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2011</span>
+		<ul class="hidden">
+			<li><a href="geolymp-series-2011.html">სერიის წესები</a></li>
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode-i-2011-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="episode-1-analysis-2011.html">გარჩევა</a></li>
+					<li><a href="episode-1-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode-2-2011-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-2-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+					<li><a href="episode-4-2011-tsu.html">ჯეოლიმპი თსუ-ში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="episode-3-2011-results.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-3-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+					<li><a href="episode-3-2011-mziuri.html">ჯეოლიმპი მზიურში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="../../contest/standings/1104.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-4-jury-report-2011.html">ჟიურის დასკვნა</a></li>
+					<li><a href="episode-4-2011-freeuni.html">ჯეოლიმპი თავისუფალ უნივერსიტეტში</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="../../contest/standings/1105.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<!--li><a href="/page/view/episode-4-jury-report-2011">ჟიურის დასკვნა</a></li>
+					<li><a href="/page/view/episode-4-2011-freeuni">ჯეოლიმპი თავისუფალ უნივერსიტეტში</a></li-->
+				</ul>
+			</li>
+			<li><span class="nav-item">Finals</span>
+				<ul class="hidden">
+					<li><a href="finals-2011-series.html">Final რაუნდი</a></li>
+					<li><a href="../../contest/standings/1106.html">Onsite შედეგები</a></li>
+					<li><a href="../../contest/standings/1107.html">Online შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--li><a href="/page/view/episode-3-analysis-2011">გარჩევა</a></li-->
+					<!--li><a href="/page/view/episode-4-jury-report-2011">ჟიურის დასკვნა</a></li>
+					<li><a href="/page/view/episode-4-2011-freeuni">ჯეოლიმპი თავისუფალ უნივერსიტეტში</a></li-->
+				</ul>
+			</li>
+
+			<li><a href="../../series/standings/7.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<li><span class="nav-item">GeOlymp Series 2010</span>
+		<ul class="hidden">
+			<li><span class="nav-item">Episode I</span>
+				<ul class="hidden">
+					<li><a href="episode-i-standings.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-1-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode II</span>
+				<ul class="hidden">
+					<li><a href="episode-ii-finished.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-2-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode III</span>
+				<ul class="hidden">
+					<li><a href="about-episode-iii.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-3-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode IV</span>
+				<ul class="hidden">
+					<li><a href="about-episode-4.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+					<li><a href="episode-4-jury-report.html">ჟიურის დასკვნა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Episode V</span>
+				<ul class="hidden">
+					<li><a href="geolymp-series-2010-episode-5-finished.html">შედეგები</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<li><a href="unavailable.html">გარჩევა</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">Final</span>
+				<ul class="hidden">
+					<li><a href="completing-geolymp-series-2010.html">Final რაუნდი</a></li>
+					<li><a href="unavailable.html">ამოცანები</a></li>
+					<!--<li><a href="http://ejudge.geolymp.org/contest/gsfinal/standings.html">შედეგები</a></li>-->
+				</ul>
+			</li>
+			<li><a href="../standings2010.html">ჯამური შედეგები</a></li>
+		</ul>
+	</li>
+	<!--li><span class="nav-item">სხვა ოლიმპიადები</span>
+		<ul class="hidden">
+			<li><span class="nav-item">ვეკუას თასი 2011</span>
+				<ul class="hidden">
+					<li><a href="/page/view/vekua-cup-2011">ოლიმპიადის შესახებ</a></li>
+					<li><a href="/page/view/vekua-cup-2011-results">შედეგები</a></li>
+					<li><a href="/page/view/vekua-cup-2011-team-results">გუნდური შედეგები</a></li>
+					<li><a href="/page/view/vekua-cup-2011-ind-results">ინდივიდუალური (დასწრებული) შედეგები</a></li>
+					<li><a href="/page/view/vekua-cup-2011-ind-online-results">ინდივიდუალური (ონლაინ) შედეგები</a></li>
+				</ul>
+			</li>
+			<li><span class="nav-item">ეროვნული ნაკრების შესარჩევი 2011</span>
+				<ul class="hidden">
+					<li><a href="/page/view/national-team-results-2011-day-1">პირველი ტური</a></li>
+					<li><a href="/page/view/national-team-results-2011-day-2">მეორე ტური</a></li>
+					<li><a href="/page/view/national-team-results-2011-final">საბოლოო შედეგები</a></li>
+					<li><a href="http://ejudge.geolymp.org/cgi-bin/new-client?contest_id=26">Upsolving</a></li>
+				</ul>
+			</li>
+			<li><a href="/page/view/baku-international-olympiad-2011">Baku, International Olympiad 2011</a></li>
+			<li><span class="nav-item">ციმბირის XII ღია ოლიმპიადა 2011</span>
+				<ul class="hidden">
+					<li><a href="/page/view/siberian-xii-open-2011">ოლიმპიადის შესახებ</a></li>
+					<li><a href="/static/siberia2011/Results_inet_tour.pdf">საერთო შედეგები</a></li>
+					<li><a href="/static/siberia2011/Invited_teams.pdf">ფინალისტთა სია</a></li>
+				</ul>
+			</li>
+			<li><a href="/page/view/ACM-ICPC-world-championship-quarterfinals">ACM ICPC - სტუდენტური მსოფლიო ჩემპიონატის მეოთხედფინალი</a></li>
+			<li><a href="/page/view/ACM-ICPC-world-championship-semifinals-results">ACM ICPC - სტუდენტური მსოფლიო ჩემპიონატის ნახევარფინალი</a></li>
+		</ul>
+	</li-->
+	<li><a href="http://www.facebook.com/geolymp/photos_albums">ფოტო გალერეა</a></li>
+	<li><a href="faq.html">FAQ</a></li>
+    <li><a href="../team.html">ორგანიზატორები</a></li>
+	<li><a href="sponsors.html">მხარდამჭერები</a><br/><br/><br/></li>
+	<li><span class="nav-item">სხვა ოლიმპიადები</span>
+		<ul class="hidden">
+			<li><a href="../../tag/cloud/2.html">მოსწავლეთა</a></li>
+			<li><a href="../../tag/cloud/1.html">სტუდენტური</a></li>
+			<li><a href="../../tag/cloud/3.html">სხვა შეჯიბრებები და არქივები</a></li>
+		</ul>
+	</li>
+
+</ul>
+            	
+            	
+</div> <!-- #left-col -->
+            <div id="middle-col">
+				
+                			<div class="article">
+			<div class="article-date">
+				<div class="day d-1"></div>
+				<div class="month m-11"></div>
+				<div class="year y-11"></div>
+			</div>
+			<div class="article-header">
+				<a href="geo-subregional-2011-analysis.html" class="article-cat">გარჩევა</a>
+				<a href="geo-subregional-2011-analysis.html" class="article-title">Georgian Subregional Contest 2011 - Analysis</a>				
+			</div>
+			<div class="clear"></div>
+			<div class="article-body">
+				<div><table  cellpadding="0" cellspacing="0" class="stat" style="text-align:center; width:400px; margin:auto;">  
+<tbody>  <tr>    <td width=10%>      <b>#</b>    </td>
+    <td width=25%>      <b>ამოცანა</b>    </td>
+    <td width=25%>      <b>გარჩევის ავტორი</b>    </td>
+  </tr>  <tr>    <td width=10%>      A    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#A">Automated Telephone Exchange</a>    </td>
+    <td width=25%>         ელდარ ბოგდანოვი </td>
+  </tr>  <tr>    <td width=10%>      B    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#B">Black Square</a>    </td>
+    <td width=25%>      ხატია ჭითაშვილი    </td>
+  </tr>  <tr>    <td width=10%>      C    </td>
+    <td width=25%>      <a href="http://geolymp.org/page/view/geo-subregional-2011-analysis#C">Cube Coloring</a>    </td>
+    <td width=25%>      ელდარ ბოგდანოვი    </td>
+  </tr>  <tr>    <td width=10%>      D    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#D">Dice</a>    </td>
+    <td width=25%>      ელდარ ბოგდანოვი   </td>
+  </tr>  <tr>    <td width=10%>      E    </td>
+    <td width=25%>       Electriﬁcation</a>    </td>
+    <td width=25%>      -    </td>
+  </tr>  <tr>    <td width=10%>      F    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#F">Flat</a>    </td>
+    <td width=25%>      ელდარ ბოგდანოვი   </td>
+  </tr>  <tr>    <td width=10%>      G    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#G">Galaxy Interconnection</a>    </td>
+    <td width=25%>      ირაკლი მერაბიშვილი   </td>
+  </tr>  <tr>    <td width=10%>      H    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#H">High Security</a>    </td>
+    <td width=25%>      ირაკლი მერაბიშვილი   </td>
+  </tr>  <tr>    <td width=10%>      I    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#I">Immediate Delivery</a>    </td>
+    <td width=25%>      ელდარ ბოგდანოვი   </td>
+  </tr>  <tr>    <td width=10%>      J    </td>
+    <td width=25%>      <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#J"> John’s Inversions</a>    </td>
+    <td width=25%>      ნიკა ჯიმშელეიშვილი   </td>
+  </tr>  <tr>    <td width=10%>      K    </td>
+    <td width=25%>    <a href="https://geolymp.org/page/view/geo-subregional-2011-analysis#K">   Kids Like Cakes </a>  </td>
+    <td width=25%>      ნიკა ჯიმშელეიშვილი  </td>
+  </tr>
+  </tbody>
+</table>
+				<br/>
+<p>ამოცანების პირობების სანახავად <a href="https://geolymp.org/static/pdf/problems_spb_2011.pdf">ამ ბმულს</a> მიჰყევით.</p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="A">ამოცანა A. Automated Telephone Exchange</a></h2></div><br/>
+<p>ამოცანაში გვთხოვენ ორი ცალი ორნიშნა რიცხვის პოვნას, რომელთა ჯამი მოცემული სამნიშნა N-ის ტოლია. ორნიშნა რიცხვებში დაშვებულია 0 პირველ პოზიციაში, ანუ 00, 01, …, 09 ასევე ორნიშნა რიცხვებად ითვლება.</p>
+
+<p>ამოხსნა ტრივიალურია: გადავარჩიოთ ციკლით 0-დან 99-ის ჩათვლით პირველი რიცხვი და შემდეგ ანალოგიურად მეორე რიცხვი და შევადაროთ მათი ჯამი N-ს. მოცემულ შეზღუდვებში ეს სრულიად საკმარისია, თუმცა ეს შეგვიძლია დავიყვანოთ ერთ ციკლამდე (მეორე რიცხვი ცალსახად განისაზღვრება როგორც N-ს მინუს პირველი რიცხვი და შეგვიძლია შევამოწმოთ რომ [0, 99] შუალედშია), ანაც საერთოდ O(1)-ში ამოვხსნათ მარტივი მსჯელობით.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="B">ამოცანა B. Black Square</a></h2></div><br/>
+
+<p>ამოცანაში შეგვიძლია გამოვყოთ ორი შემთხვევა: პირველი, როცა შემოსულ სტრიქონში არცერთი შავი ბლოკი არაა და მეორე - როცა შემოსული სტრიქონი შეიცავს შავ ბლოკებს.<br/>
+ორივე შემთხვევაში შეგვიძლია დავადგინოთ, რა დროს გვექნება უნიკალური ან შეუძლებელი სიტუაცია და ყველა დანარჩენი გაურკვეველს მიეკუთვნება.</p>
+
+
+<p>პირველი შემთხვევა:</br>
+მოცემული k-ური სტრიქონი საწყის მართკუთხედს ორ - ზედა და ქვედა მართკუთხედად გაყოფს.</p>
+
+<p>უნიკალური სიტუაცია: უნიკალური შემთხვევა გვექნება მხოლოდ მაშინ, თუ ამ ორი მართკუთხედიდან მხოლოდ ერთში შეიძლება ჩავდგათ მოცემული კვადრატი და ისიც მხოლოდ ერთნაირად. ეს კი მოხდება მხოლოდ მაშინ თუ ორი მართკუთხედიდან რომელიმე ერთის გვერდები ზუსტად S-ის ტოლი იქნება, ხოლო მეორე მართკუთხედში ეს კვადრატი ვერ ჩაეტევა.</p>
+
+<p>შეუძლებელი სიტუაცია: როცა კვადრატის ჩასმა არ შეგვიძლია არც სტრიქონის მაღლა და არც დაბლა, ანუ როცა ორივე მიღებული მართკუთხედის სიმაღლე კვადრატის გვერდზე ნაკლებია (k - 1 < s და m - k < s).</p>
+
+<p>ყველა დანარჩენი სიტუაცია გაურკვეველს მიეკუთვნება - ანუ რამდენიმენაირად შეიძლება კვადრატის ჩასმა ამ ორ მიღებულ მართკუთხედში.</p>
+
+
+<p>მეორე შემთხვევა:<br/>
+შეუძლებელი სიტუაცია შეიძლება იყოს მხოლოდ ორ შემთხვევაში: პირველი შემთხვევა - როცა მოცემულ სტრიქონში შავი ბლოკების რამდენიმე მიმდევრობაა, ანუ მიიღება რამდენიმე შეკრული შავი ფიგურა და არა ერთადერთი. მეორე შემთხვევა - როცა სტრიქონში შავი ბლოკების მიმდევრობის სიგრძე არ უდრის ჩასახატი კვადრატის გვერდს. </p>
+
+<p>თუ კვადრატის ჩახატვა შესაძლებელია, მაშინ ვნახოთ, შეიძლება თუ არა მისი უნიკალურად ჩასმა:<br/>
+კვადრატის უნიკალურად ჩასმა სამ შემთხვევაშია შესაძლებელი:<br/>
+1) როცა საწყისი მათკუთხედის სიმაღლე ჩასასმელი კვადრატის გვერდის ტოლია.<br/>
+2) როცა k = 1 ან k = m, ანუ კვადრატი სულ ზემოთ იწყება ან სულ ქვემოთ მთავრდება.<br/>
+3) როცა ჩასასმელი კვადრატის გვერდი 1-ის ტოლია, ამ შემთხვევაში ჩასახატი კვადრატი უკვე მოცემულ სტრიქონშია.<br/>
+ყველა დანარჩენი შემთხვევა გაურკვეველს მიეკუთვნება.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ხატია ჭითაშვილის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="C">ამოცანა C. Cube Coloring</a></h2></div><br/>
+
+<p>ეს ამოცანა ამომხსნელისგან ბევრად უფრო მეტ ტექნიკას ელოდა, ვიდრე იდეურ სირთულეს წარმოადგენდა. ავიღოთ პირველივე წახნაგის “ხილვა” და გადავარჩიოთ მისი მეზობელი ოთხი წახნაგის მიმდევრობა (ანუ ABCDE ხილვისთვის BCDE A-ს გარშემო რა მიმდევრობით დალაგდება). ასეთი სულ 4! კომბინაციაა, მაგრამ რეალურად ერთ-ერთი მეზობელი წახნაგი შეგვიძლია ნებისმიერ ადგილას, მაგალითად წინა წახნაგის მარჯვნივ დავაფიქსიროთ და 3! ვარიანტის გადარჩევა დაგვრჩება. ეს პირველი წახნაგი ჩვენი ასაგები კუბის წინა წახნაგი იყოს (ის, რომელიც პასუხში მე-3 პოზიციაში გამოგვაქვს). მისი მეზობლების დაფიქსირების შემდეგ ჩვენ გაურკვეველი გვრჩება კუბის ერთადერთი წახნაგი - უკანა, რომელიც პირველ ხილვაში არ ჩანს. გადავარჩიოთ, დარჩენილი 5 ხილვიდან რომელი იქნება უკანა წახნაგის ხილვა. მისი მეზობელი წახნაგების სიმრავლე ზუსტად უნდა ემთხვეოდეს პირველი ხილვის მეზობელი წახნაგების სიმრავლეს, წინააღმდეგ შემთხვევაში ეს ორი ხილვა ვერ იქნება ერთსადაიმავე კუბის მოპირდაპირე წახნაგების ხილვები. შესაბამისი ხილვის შერჩევის შემდეგ კუბის ყველა წახნაგი ცნობილია და უნდა შევამოწმოთ, რომ დარჩენილი 4 ხილვა შეიძლება შევუსაბამოთ კუბის დანარჩენ წახნაგებს. გადავარჩიოთ, რომელი ხილვა რომელ წახნაგს შევუსაბამოთ (4! ვარიანტი) და შევამოწმოთ, რომ ხილვა თავსებადია აგებული კუბის ამ წახნაგთან - ამისთვის მისი წინა წახნაგი კუბის შესაბამის წახნაგს უნდა დაემთხვას და ასევე უნდა დაემთხვას მეზობელ წახნაგთა სიმრავლეები.</p>
+
+<p>ამგვარად, 3! * 5 * 4! ვარიანტიდან უნდა ვიპოვოთ ისეთები, რომლებშიც ხილვები თავსებადია ერთმანეთთან. შეიძლება შედეგად რამდენიმე სტრიქონი მივიღოთ, რომლებიც ტოლი არაა, მაგრამ მაინც ერთსადაიმავე კუბს აღწერენ, მაგალითად BEACFD და AEDCBF. ამ შემთხვევაში ორი კუბი ერთმანეთისგან გადატრიალებით მიიღება. ამიტომ სტრიქონების წყვილებისთვის უნდა შევამოწმოთ ერთი კუბისთვის მისი ყველა შესაძლო პოზიცია და ვნახოთ, მისი ჩანაწერი მეორე კუბისას თუ დაემთხვევა. ვინაიდან კუბს სულ 24 შესაძლო პოზიცია აქვს (წინა წახნაგის და მის ერთ-ერთი მეზობლის დაფიქსირებით კუბსაც აფიქსირებთ), შეგიძლიათ ყოველი მათგანისთვის ჩამოწეროთ კუბის ყველა წახნაგი (სულ 144 რიცხვი :) ) და ასე შეადაროთ. ანაც ჩამოწეროთ მხოლოდ 4 გადატრიალების (წინ, უკან, მარცხნივ, მარჯვნივ) დროს წახნაგები როგორ გადალაგდება და შემდეგ BFS-ით ან DFS-ით პროგრამის დასაწყისში დაადგინოთ ყველა მიღებადი პოზიცია.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="D">ამოცანა D. Dice</a></h2></div><br/>
+
+<p>გავიხსენოთ ამოცანა: გვაქვს N ცალი უჩვეულო კამათელი, მათგან i-ურს A<sub>i</sub> ცალი გვერდი (წახნაგი) აქვს. აღვნიშნოთ M-ით ყველა A<sub>i</sub> რიცხვის ჯამი. უნდა გადავანაწილოთ რიცხვები 1-დან M-ის ჩათვლით კამათლების გვერდებზე ისე, რომ ყველა კამათლის ერთდროულად გაგორებისას ამოსულ რიცხვთა ჯამის მათემატიკური მოლოდინი მაქსიმალური იყოს.</p>
+
+<p>პირველ რიგში, დავაზუსტოთ, რას წარმოადგენს ამ ამოცანისთვის მათემატიკური მოლოდინი. წარმოიდგინეთ, რომ კამათლების ჩვენი კრებული გავაგორეთ უსასრულოდ ბევრჯერ. საშუალოდ რა ჯამსაც მივიღებდით ამ გაგორებების შედეგად, ის არის ჯამის მათემატიკური მოლოდინი. შესაბამისად, ერთ კამათელზე გაგორების შედეგად ამოსული რიცხვის მათ. მოლოდინია ისეთი მნიშვნელობა, რომელიც უსასრულო რაოდენობის გაგორების შედეგად იქნებოდა ამოსული რიცხვების საშუალო. რამდენიმე კამათელზე მოსული ჯამის მათემატიკური მოლოდინი ყოველ კამათელზე მოსული რიცხვის მათ. მოლოდინების ჯამია.</p>
+
+<p>ვთქვათ, გვაქვს კამათელი K გვერდით და გვერდებს აწერია რიცხვები b<sub>1</sub>, b<sub>2</sub>, …, b<sub>K</sub>. ამ კამათელზე ერთი გაგორების შედეგად მოსული რიცხვის მათ. მოლოდინია b რიცხვების საშუალო არითმეტიკული: (b<sub>1</sub> + b<sub>2</sub> + … + b<sub>K</sub>) / K. გამოდის, რომ რაც უფრო დიდია გვერდების რაოდენობა, მით უფრო პატარა წონა აქვს მასზე დაწერილ თითოეულ რიცხვს საბოლოო მათ. მოლოდინში. ვინაიდან მისი მაქსიმიზაცია გვინდა, უფრო დიდი რიცხვები უფრო მცირეგვერდიან კამათლებზე უნდა მოვათავსოთ.</p>
+
+<p>ამ დასკვნის შემდეგ ამოხსნა მარტივი ხდება: დავალაგოთ კამათლები გვერდების რაოდენობის მიხედვით (მათი საწყისი ნომრები შევინახოთ) და მივანიჭოთ მათ რიცხვები M-იდან ქვემოთ. დავადგინოთ ფორმულის თანახმად ჯამის მათ. მოლოდინის მნიშვნელობა და დავბეჭდოთ ისიც და კამათლებისთვის მინიჭებული რიცხვებიც კამათლების საწყისი მიმდევრობის დაცვით.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="F">ამოცანა F. Flat</a></h2></div><br/>
+
+<p>ამ ამოცანაში რამდენიმეოთახიანი ბინის ყველა ოთახის და დასაძინებელი ოთახების ფართობი და ბინის საფასური უნდა დაგვეთვალა მოცემული ფორმულის მეშვეობით. ყოველი ოთახი შეიძლება ყოფილიყო bedroom, bathroom, kitchen, balcony ან other ტიპის. ბინის საფასურის ფორმულა შემდეგი იყო: (ბალკონების გარდა ყველა ოთახის ფართობი + ბალკონების ფართობის ნახევარი) * 1 კვადრატული მეტრის ფასზე. გამოდის, რომ რეალურად ცალკე მხოლოდ bedroom და balcony ტიპის ოთახები უნდა დაგვემუშავებინა, დანარჩენი სამისთვის ერთიდაიგივე პროცედურა ხორციელდებოდა.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="G">ამოცანა G. Galaxy Interconnection</a></h2></div><br/>
+
+<p>საკმაოდ რთულად დაწერილი პირობის ყურადღებით წაკითხვის შემდეგ შეიძლება ამოცანას მივცეთ შემდეგი ინტერპრეტაცია გრაფთა თეორიის ენაზე:<br/>
+მოცემულია ბმული გრაფი, რომელშიც აუცილებლად არსებობს ერთი მაინც K სიგრძის ციკლი და რომელშიც ყველა წვეროს ჰყავს K–ზე ნაკლები რაოდენობის მეზობელი. საჭიროა ამ გრაფის წვეროები შევღებოთ ფერებით 1..K ისე, რომ ყოველი ორი მეზობელი განსხვავებული ფერის იყოს და ასევე ყოველი წვეროდან შეიძლებოდეს K-1 წიბოს გავლა ისე, რომ ყველა K (საწყისის ჩათვლით) გავლილი წვეროს ფერი სხვადასხვა იყოს.</p>
+
+<p><strong>იდეა</strong><br/>
+თუ ყოველ წვეროს ეყოლება მეზობელი, რომლის ფერიც “1–ით ნაკლებია” ამ წვეროს ფერზე (ანუ, წვეროს ფერით K უნდა ყავდეს მეზობელი ფერით K-1, …, 2–ს –  1, ხოლო 1–ს - K.), მაშინ მეორე პირობა შესრულებული იქნება.</p>
+
+<p><strong>ამოხსნა</strong><br/>
+მანამ გვაქვს შესაღები წვერო, გავიმეოროთ შემდეგი:<br/>
+თუ ყველა წვერო შეუღებავია, რომელიმე შევღებოთ ფერით 1.<br/>
+თუ არა: ავიღოთ წვერო, რომელსაც ყავს 1 მაინც შეღებილი მეზობელი. ვთქვათ მისი მეზობლების ფერებია 1,2,5,7,8 (K=8), დავუმატოთ ამ სიმრავლის ყველა ელემენტს 1, მივიღებთ სიმრავლეს {2, 3, 6, 8, 1}. ვიპოვოთ მეორე სიმრავლეში ისეთი, რომელსაც არ შეიცავს პირველი, მაგ.: 6. მიღებული რიცხვი “გამოდგება” ამ წვეროს ფერად, იგი განსხვავდება ყველა მეზობლის ფერისგან და ამასთან ყავს მეზობელი ფერით 5. იოლი დასანახია, რომ ამგვარად შეღებილი გრაფი დააკმაყოფილებს ამოცანაში მოთხოვნილ ორივე პირობას.</p>
+
+<p><strong>შენიშვნა</strong><br/>
+გასაგებია, რომ ტრივიალურ რეალიზაციას, რომლის დროსაც ყოველ ჯერზე დავიწყებთ შესაღები კანდიდატის ძებნას თავიდან, ექნება O(K * N<sup>2</sup>) სირთულე და ჩავარდება დროში. DFS-ის გამოყენებით შეიძლება დავიწყოთ შეღებვა ნებისმიერი წვეროდან და O(K * N) დროში დავასრულოთ მთლიანი პროცედურა.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ირაკლი მერაბიშვილის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="H">ამოცანა H. High Security</a></h2></div><br/>
+
+<p>მოცემულია 5 სიმბოლოსგან შემდგარი N ცალი სტრიქონი. გვეკითხებიან ყოველი 0 ≤ k ≤ 5 თვის ვიპოვოთ ისეთ სტრიქონთა წყვილების რაოდენობა, რომლებიც განსხვავდებიან ზუსტად k პოზიციაში.</p>
+
+<p>(1) განვიხილოთ გამარტივებული ამოცანა: ვიპოვოთ ერთნაირ სტრიქონთა წყვილების რაოდენობა.  ამისთვის შეიძლება გამოვიყენოთ სტანდარტული სტრუქტურა Map, რომელშიც ყოველი სტრიქონისთვის შევინახავთ მის ტოლ სტრიქონთა რაოდენობას მოცემულებიდან. ყოველი სტრიქონისთვის შევამოწმებთ არის თუ არა უკვე სტრუქტურაში მისი ტოლი, თუ არ არის – დავამატებთ და შევუსაბამებთ 1–ს, თუ უკვე არის – დავუმატებთ 1–ს მის შესაბამის რიცხვს. მაგ. მიმდევრობისთვის {A, B, B, A, A, A, X} მივიღებთ შესაბამისობას: A:4, B:2, X:1. ამის შემდეგ უკვე შეგვიძლია გავიაროთ სტრუქტურაში ყოველი სტრიქონის შესაბამისი რიცხვი T და პასუხს დავუმატოთ T*(T-1)/2:<br/>
+4*3/2 + 2*1/2 + 1*0/2 = 7 (დარწმუნდით, რომ წინა მაგალითში არის ზუსტად 7 ერთნაირი სტრიქონების წყვილი).</p>
+
+<p>(2) იმისთვის, რომ დავთვალოთ ისეთ სტრიქონთა წყვილების რაოდენობა, რომლებიც მაგ. არ განსხვავდებიან პირველ და მეოთხე პოზიციებზე, შეგვიძლია თითოეული სტრიქონიდან წავშალოთ მე–2, მე–3 და მე–5 სიმბოლოები, ხოლო მიღებული მიმდევრობისთვის გავიმეორებთ წინა ამოცანაში გამოყენებული მეთოდი. ისეთი წყვილების დასათვლელად, რომლებსაც <strong>სულ ცოტა</strong> 2 სიმბოლო აქვთ საერთო, საკმარისი იქნება გავიმეოროთ წინამდებარე ყოველი წასაშლელი პოზიციების სამეულისთვის და მიღებული პასუხები შევკრიბოთ.<br/>
+გასაგებია რომ ასეთ წყვილთა რაოდენობაში მოხვდებიან ისეთებიც, რომლებსაც სამი საერთო სიმბოლო აქვთ. მაგ.: ABCXX და ABCYY დაემთხვევიან {1,2}, {1,3} და {2,3} პოზიციებზე. თუ გვაინტერესებს ისეთი წყვილების რაოდენობა, რომლებსაც <strong>ზუსტად</strong> 2 სიმბოლო აქვთ საერთო, დამატებითი გამოთვლების გაკეთება იქნება საჭირო.</p>
+
+<p>(3)<br/>
+<strong>ბაზა (k=0 საწყის ამოცანაში)</strong>
+წინამდებარე მეთოდით ზუსტად დაითვლება ერთნაირ სტრიქონთა წყვილების რაოდენობა F(0).</p>
+
+<p><strong>გადასვლა</strong><br/>
+დათვლილია G(t): ისეთი წყვილების რაოდენობა, რომლებსაც <strong>სულ ცოტა</strong> 5-t საერთო სიმბოლო აქვთ, ასევე დათვლილია F(0), …, F(t-1).</p>
+<pre><code class="brush: js;">F(t) = G(t) - C(5-0, 5-t) * F(0) - C(5-1, 5-t) * F(1) - … - C(5-(t-1), 5-t) * F(t-1).</code></pre>
+<p>დამტკიცებას მკითხველს ვუტოვებთ დამოუკიდებელი მუშაობისთვის.</p>
+
+
+<p><br/><b>გარჩევა მომზადებულია ირაკლი მერაბიშვილის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="I">ამოცანა I. Immediate Delivery</a></h2></div><br/>
+
+<p>ამოცანაში მოცემული გვქონდა ბმული გრაფი N ≤ 18 წვეროთი. დროის საწყის მომენტში პირველი წვეროდან მოძრაობას იწყებდა ორი ადამიანი. ისინი კურიერები არიან, წვერო 1 მათ ოფისს, ხოლო დანარჩენი წვეროები დანიშნულების ობიექტებს წარმოადგენს. კურიერები პარალელურად და დამოუკიდებლად მოძრაობენ და უნდა მოახერხონ ყოველ დანიშნულების ობიექტში მიიტანონ გზავნილი. გზავნილის მისატანად ობიექტს ერთ-ერთი კურიერი მაინც უნდა ეწვიოს. საპოვნელია მინიმალური დრო, რომელშიც მოხერხდება ყველა ობიექტში გზავნილის მიტანა.</p>
+
+<p>ერთი შეხედვით, ამოცანა <a href="http://en.wikipedia.org/wiki/Hamiltonian_path">ჰამილტონის გზის პოვნის ამოცანას</a> ჰგავს: გრაფის ყველა წვერო უნდა შემოვიაროთ. მაგრამ ჰამილტონის გზაში არ შეიძლება წვეროების განმეორება, აქ კი ეს დაშვებულია.</p>
+
+<p>ამოსახსნელად მივმართოთ დინამიურ პროგრამირებას. აღვნიშნოთ minTime (S, V) -თი მინიმალური დრო, რომელშიც ერთმა კურიერმა შეიძლება მიიტანოს S წვეროების სიმრავლის ყოველ წვეროში გზავნილები ისე, რომ ბოლოს V წვეროში აღმოჩნდეს. შეიძლება მან ამ დროს სხვა წვეროებზეც გაიაროს, მაგრამ ისინი S სიმრავლეში არ შეგვაქვს. ანუ მაგალითად თუ სულ გვაქვს 4 წვერო და S = {1, 4}, ვიცით რომ კურიერმა ნამდვილად გაიარა წვეროები 1 და 4, ხოლო 2 და 3-ში შეიძლება იყო, შეიძლება არა.</p>
+
+<p>თუ გვეცოდინება ყველა შესაძლო S სიმრავლესა და V წვეროსთვის minTime(S, V)-ს მნიშვნელობა, ამოცანის შეკითხვას პასუხს მარტივად გავცემთ. ყოველი შესაძლო S-ისთვის ვიპოვოთ მინიმალური minTime(S, i) ყველა i-ს შორის და მინიმალური minTime({1,2,...,N} \ S, j) ყველა j-ს შორის, ანუ S სიმრავლის შემოვლის ყველაზე იაფი ვარიანტი და {S} სიმრავლის სრულ სიმრავლემდე დამატების შემოვლის ყველაზე იაფი ვარიანტი. კონკრეტული S-ისთვის ამ ორ მნიშვნელობას შორის მაქსიმუმია ის დრო, რომელიც დასჭირდება ორ კურიერს ყველა წვეროს შემოსავლელად, თუ პირველმა S სიმრავლის ობიექტებში მიიტანა გზავნილები, მეორემ კი დარჩენილ ობიექტებში. შესაბამისად, ყველა S-ისთვის ავირჩიოთ ამ მაქსიმუმებს შორის მინიმალური და გვექნება ამოცანის პასუხი.</p>
+
+<p>როგორ გამოვთვალოთ minTime(S, V) მნიშვნელობები? თავიდან ვიპოვოთ გრაფში წვეროს ყველა წყვილს შორის უმოკლესი მანძილი. ამისთვის <a href="http://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm">ფლოიდ-ვორშელის ალგორითმია</a> ზედგამოჭრილი. დასაწყისში ყველა minTime-ს შევუსაბამოთ უსასრულობა, რაც გამოხატავს რომ ალგორითმის საწყის ეტაპზე ეს მნიშვნელობები უცნობია. minTime({1}, 1) კი 0-ის ტოლი იქნება. შემდეგ S სიმრავლეებს მივყვეთ ისეთი მიმდევრობით, რომ ყოველი სიმრავლისთვის ჯერ აუცილებლად მისი ქვესიმრავლეები იყოს განხილული, ხოლო V წვეროებს ნებისმიერი მიმდევრობით. ყოველი ({S}, V) წყვილისთვის განვიხილოთ ისეთი U წვერო, რომელიც არ შედის S სიმრავლეში და შევამოწმოთ, ნაკლები ხომ არაა minTime(S, V) + pathLen(V, U), ვიდრე minTime(S + {U}, U), რა შემთხვევაშიც განვაახლოთ minTime(S + {U}, V) მნიშვნელობა. ეს განახლება ტოლფასია იმის თქმის, რომ ჯერ S სიმრავლის შემოვლა ისე, რომ V წვეროში დავამთავროთ, და შემდეგ V-დან U-ში გადასვლა არის უფრო სწრაფი ვარიანტი S+{U} სიმრავლის შემოვლის U-თი დამთავრებით, ვიდრე რაც იყო ცნობილი ალგორითმის მუშაობის მიმდინარე მომენტამდე.</p>
+
+<p>შევაფასოთ ალგორითმის სირთულე. სულ არსებობს O(2<sup style="vertical-align: super;">N</sup> * N) ცალი მდგომარეობა (რეალურად 2<sup>N-1</sup> * N, ვინაიდან პირველი წვერო ყველა ჩვენთვის საინტერესო სიმრავლეში შედის) და ყოველი მათგანიდან ჩვენ O(N) წვეროს ვიხილავთ სხვა მდგომარეობებისთვის ოპტიმალური პასუხის საპოვნელად. შესაბამისად, ალგორითმის სირთულეა O(2<sup>N</sup> * N<sup>2</sup>).</p>
+
+<p><br/><b>გარჩევა მომზადებულია ელდარ ბოგდანოვის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="J">ამოცანა J. John’s Inversions</a></h2></div><br/>
+
+<p>განვიხილოთ ბარათების ყოველი წყვილი (i,j).</p>
+<p>არის 2 შემთხვევა:<br/>
+1) კარგი შემთხვევა: r[i] ≤ r[j] და b[i] ≤ b[j] (ან პირიქით).<br/>
+ამ შემთხვევაში თუ ბარათებს დავალაგებთ r[i] ების ზრდადობით (ტოლობის შემთხვევაში b[i] ების ზრდადობით), მაშინ ასეთი წყვილისთვის ინვერსიების რაოდენობა იქნება 0, ანუ საუკეთესო შესაძლო.</p>
+
+<p>2) ცუდი შემთხვევა: r[i] > r[j] და b[i] < b[j] (ან პირიქით)<br/>
+ამ დროს ეს 2 ბარათი როგორც არ უნდა დავალაგოთ, გვექნება 1 ინვერსია. ასეთი წყვილებისთვის დალაგების თანმიმდევრობას აზრი არ აქვს.</p>
+
+<p>შესაბამისად, ჩვენ თუ დავალაგებთ ბარათებს ისე, როგორც კარგ შემთხვევაშია აღწერილი, გვექნება ინვერსიების მინიმალური რაოდენობა.</p>
+
+<p>დასათვლელი რჩება მხოლოდ ერთ მასივში ინვერსიების რაოდენობა, რაც ძალიან ცნობილი ამოცანაა. N ≤ 100000, ამიტომ საჭიროა სწრაფი ამოხსნა. ეს ამოცანა O(NlogN) დროში იხსნება რამდენიმე გზით, მათ შორის:<br/>
+1) QuickSort ის ოდნავ შეცვლით.<br/>
+2) MergeSort ის ოდნავ შეცვლით.<br/>
+3) ინტერვალთა ხეებით (ფენვიკის ხეც საკმარისია).</p>
+
+<p><br/><b>გარჩევა მომზადებულია ნიკა ჯიმშელეიშვილის მიერ.</b></p>
+
+<div class="hr"></div><br/><br/>
+<div style="text-align:center"><h2><a name="K">ამოცანა K. Kids Like Cake</a></h2></div><br/>
+
+<p>პირველი დაკვირვება: რადგან დიდი და პატარა სამკუთხედები არ იკვეთება, ამიტომ მოიძებნება ისეთი დიაგონალი, რომლის ერთ მხარეს დიდი სამკუთხედია, ხოლო მეორე მხარეს პატარა.<br/>
+გადავარჩიოთ ეს დიაგონალი და ვიპოვო ერთ მხარეს მაქსიმალური ფართობის (დიდი) სამკუთხედი, ხოლო მეორე მხარეს მინიმალური ფართობის (პატარა). <br/>
+თუმცა, ეს თუ პირდაპირ გავაკეთეთ, ამოხსნა არ იქნება სწრაფი. ამიტომ დავამატოთ კიდევ ერთი შეზღუდვა: დიდი სამკუთხედის ერთ-ერთი გვერდი დაემთხვეს ამ დიაგონალს.<br/>
+სწრაფი ამოხსნა ასეთია: გადავარჩიოთ დიაგონალის ერთი ბოლო. მეორე ბოლოც უნდა გადავარჩიოთ, თუმცა ისე, რომ დიდი სამკუთხედის მესამე წვერო ყოველ ჯერზე თავიდან არ ვიპოვოთ: ძებნა გავაგრძელოთ წინა იტერაციაზე ნაპოვნიდან. (მინიშნება: ვამოწმებთ სამკუთხედის სიმაღლეს, რადგან ფუძე, ანუ დიაგონალი მუდმივია). ჯამში ეს იმუშავებს კვადრატულ დროში.</p>
+<p>ამით დიდი სამკუთხედის პრობლემა მოხსნილია. რაც შეეხება მცირე სამკუთხედს - აქ საქმე უფრო მარტივადაა. ცხადია, რომ ის შედგება 3 მეზობელი წვეროსგან, ამიტომ შესაძლო ვარიანტების განხილვა დიდ სირთულეს არ წარმოადგენს.</p>
+
+<p>საჭიროა მხოლოდ ამ ყველაფრის აკურატული რეალიზაცია.</p>
+
+<p><br/><b>გარჩევა მომზადებულია ნიკა ჯიმშელეიშვილის მიერ.</b></p></div>
+				<div class="clear"></div>
+			</div>
+			<div class="tag-area">
+									
+					<ul class="article-tags">
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/ACM%20ICPC.html">ACM ICPC</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/DFS.html">DFS</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/MergeSort.html">MergeSort</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/QuickSort.html">QuickSort</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/გარჩევა.html">გარჩევა</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/გრაფთა%20თეორია.html">გრაფთა თეორია</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/დინამიური%20პროგრამირება.html">დინამიური პროგრამირება</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/ინტერვალთა%20ხეები.html">ინტერვალთა ხეები</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/სიმულაცია.html">სიმულაცია</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/სტუდენტური%20ოლიმპიადა.html">სტუდენტური ოლიმპიადა</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/ფლოიდ-ვორშელის%20ალგორითმი.html">ფლოიდ-ვორშელის ალგორითმი</a></div><div class="tag-end"></div></li>					
+																		<li><div class="tag-start"></div><div class="tag-mid"><a href="../tag/ხარბი%20ალგორითმი.html">ხარბი ალგორითმი</a></div><div class="tag-end"></div></li>					
+											</ul>
+								<div class="clear"></div>
+			</div>
+			<div class="article-bottom"></div>
+		</div>
+								
+						<div class="info">გთხოვთ გაიარეთ ავტორიზაცია კომენტარის გამოსაქვეყნებლად.</div>
+			            </div> <!-- #middle-col -->
+
+            <div id="right-col">
+
+    
+    
+
+	<a id="facebook-btn" href="http://www.facebook.com/geolymp">სიახლეები Facebook-ზე</a>
+	
+	<div id="supporter-block">
+		<div class="block-header">მხარდამჭერები</div>
+		<br/>
+		<a href="http://president.gov.ge/ge/" target="blank"><img src="../../static/images/supporters/president_administration.png" style="margin:0px"/></a>
+		<br/><br/>
+		<a id="gc" href="http://www.georgiancard.ge/" target="blank"></a>
+		<br/><br/>
+		<!--a href="http://lunet.ge/" target="blank"><img src="/static/images/supporters/lunet.png"/></a-->
+		<a href="http://innotec.ge/" target="blank"><img src="../../static/images/supporters/innotec.jpg" style="margin:0px"/></a>
+		<br/>
+
+	</div> <!-- #supporter-block -->
+
+	<div id="rec-comments-block">
+    <div class="block-header">ახალი კომენტარები</div>
+	 		<table>
+			            <tr>
+                <td><a href="../../user/profile/Dixtosa.html" class="unrated-coder">Dixtosa</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="episode-2-analysis.html">Episode II - Analysis...</a>
+					<div class="comment">Eშისაიდან მოვიდა 3**13?ისე 4 * 52 * 3**13 = 331M+ ...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/Quick.html" class="unrated-coder">Quick</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="final-episode-starts-2013.html">GeOlymp 2013 - ფინალური ეპიზოდი იწყება...</a>
+					<div class="comment">Upsolving ჩაირთო...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/saba_tavdgiridze.html" class="unrated-coder">saba_tavdgiridze</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="final-episode-starts-2013.html">GeOlymp 2013 - ფინალური ეპიზოდი იწყება...</a>
+					<div class="comment">აღარ მინდა.:)...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/saba_tavdgiridze.html" class="unrated-coder">saba_tavdgiridze</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="final-episode-starts-2013.html">GeOlymp 2013 - ფინალური ეპიზოდი იწყება...</a>
+					<div class="comment">B ამოცანის 17 ტესტს ვერ მიმანიშნებთ?...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/tornike5.html" class="unrated-coder">tornike5</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="geolymp-2013-about-finals.html">GeOlymp 2013 - ფინალის შესახებ...</a>
+					<div class="comment">ვაპირებდი იგივე მეკითხა მარა მეგონა უეჭველი იქნება...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/giorgi123.html" class="unrated-coder">giorgi123</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="geolymp-2013-about-finals.html">GeOlymp 2013 - ფინალის შესახებ...</a>
+					<div class="comment">მადლობა.შარშან ფინალში ამოცანების ყურებით ვიფარგლე...</div>
+				</td>
+            </tr>
+			            <tr>
+                <td><a href="../../user/profile/Elle.html" class="unrated-coder">Elle</a> <img src="../../css/images/small_blue_arrows.png"/> <a href="geolymp-2013-about-finals.html">GeOlymp 2013 - ფინალის შესახებ...</a>
+					<div class="comment">შარშან ფინალს codeblocks-ით წერდით?დავაყენეთ codeb...</div>
+				</td>
+            </tr>
+			        </table>
+	 </div> <!-- #rec-comments-block -->
+    
+</div> <!-- #right-col -->
+            <div class="clear"></div>
+        </div> <!-- #container -->
+    </div> <!-- #container-wrapper -->
+
+<script type="text/javascript" src="../../js/jquery.jeditable/jquery.jeditable.mini.js"></script>
+
+<script type="text/javascript" src="../../js/smarkup/jquery.smarkup.min.js"></script>
+<script type="text/javascript" src="../../js/smarkup/addons/commons/addons.js"></script>
+<script type="text/javascript" src="../../js/smarkup/conf/bbcode/conf.js"></script>
+
+<script type="text/javascript" src="../../js/jquery.countdown/jquery.countdown.pack.js"></script>
+<script type="text/javascript" src="../../js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+<script type="text/javascript" src="../../js/syntaxhighlighter/scripts/shCore.js"></script>
+<script type="text/javascript" src="../../js/geolymp.js"></script>
+<script type="text/javascript" src="../../js/geokbd.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+		GeoKBD.map({
+			forms :'comment-form'
+		});
+		$('#main-nav').treelist();
+
+					
+			var contestDate = new Date(2013, 5, 23, 16, 00);
+			//var contestDate = new Date(2011,2,24,14,0);
+			$('#countdown').countdown(
+				{
+					until: contestDate,
+					layout: '<li>{dn}</li><li class="text">დღე</li><li>{hn}</li><li class="text">საათი</li><li>{mn}</li><li class="text">წუთი დაწყებამდე</li>',
+					serverSync: serverTime
+			});
+
+			function serverTime() {
+				var time = null;
+				$.ajax({url: '/serverTime.php',
+				//$.ajax({url: 'http://localhost/geolymp/geolymp/serverTime.php',
+					async: false, dataType: 'text',
+					success: function(text) {
+						time = new Date(text);
+					}, error: function(http, message, exc) {
+						time = new Date();
+				}});
+				return time;
+			}
+		
+
+
+		// Smarkup
+		$('.bbcode-textarea').sMarkUp('bbcode', 250);
+
+					$('.adm').hide();
+		
+		// user post edit
+		$('.user-editable-post').editable('/thread/edit_post', {
+			 id 	   : 'post_id',
+			 name 	   : 'post_content',
+			 type      : 'textarea',
+			 cancel    : 'გაუქმება',
+			 submit    : 'შენახვა',
+			 onblur    : 'ignore',
+			 event     : "dblclick",
+			 indicator : '<img src="../../js/jquery.jeditable/indicator.gif">',
+			 tooltip   : 'ჩასწორებისთვის ორჯერ დააჭირეთ...',
+			 loadurl   : '/thread/get_ajax_post'
+		 });
+
+		$('.user-post-edit').click(function(){
+			var post_id = $(this).attr('rel');
+			$('#p' + post_id).dblclick();
+		});
+
+	});
+</script>
+
+
+</body>
+</html>
